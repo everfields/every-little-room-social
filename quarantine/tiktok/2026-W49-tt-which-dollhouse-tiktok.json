@@ -17,5 +17,31 @@
     "realistic": false
   },
   "trial": false,
-  "earliest": "2026-11-29T21:00:00Z"
+  "earliest": "2026-11-29T21:00:00Z",
+  "intake": {
+    "ok": false,
+    "at": "2026-11-29T20:32:21Z",
+    "problems": [
+      "near-duplicate of 2026-W49-tt-which-dollhouse-nov29-tiktok (distance 0.0)",
+      "the caption repeats an earlier one on this network"
+    ],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 36.6,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 3574369
+    },
+    "phash": [
+      "6c186f6d25008400",
+      "2e5c4f0000000200",
+      "675c160000000200",
+      "27684f2f03001201",
+      "6c000b4b5b002700"
+    ]
+  }
 }
