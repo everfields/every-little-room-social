@@ -647,6 +647,898 @@
     "generated": false,
     "realistic": false
    }
+  },
+  {
+   "id": "2026-W49-tt-purrfect-or-meowmazing",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Purrfect or Meow-mazing? The Meow-mazing with printed eyes was about $25 at Walmart in our Nov 29 check (about $50 before Nov 23), and it takes no batteries. The Purrfect, the 2021 original with an elevator, is about $70 regular at Kohl's, sometimes on sale. Whether Deluxe Rooms fit the Meow-mazing, we couldn't confirm. Type everylittleroom.com/tt for both side by side. #giftideas #parentsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T20:00:00Z",
+   "script": "TikTok cut of 2026-W47-answer-purrfect-or-meowmazing (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Dollhouse guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents and grandparents",
+       "title": "Purrfect at $70, or Meow-mazing at $25?",
+       "sub": "Stores use the names loosely.",
+       "say": "Purrfect at about seventy, or Meow-mazing at about twenty-five? Stores use the names loosely."
+      },
+      {
+       "type": "facts",
+       "title": "How to tell them apart",
+       "items": [
+        {
+         "k": "Meow-mazing",
+         "v": "Printed eyes that change as you move. No batteries.",
+         "tone": "green",
+         "say": "The Meow-mazing has printed eyes that change as you move, and no batteries."
+        },
+        {
+         "k": "Purrfect",
+         "v": "The 2021 original. Listed with an elevator and sounds.",
+         "tone": "yellow",
+         "say": "The Purrfect is the 2021 original, listed with an elevator and sounds."
+        }
+       ]
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$25",
+         "name": "Meow-mazing",
+         "line": "At Walmart since Nov 23, about $50 before",
+         "sound": "Start here if you have none",
+         "tone": "green",
+         "say": "Meow-mazing: about twenty-five at Walmart, down from fifty."
+        },
+        {
+         "price": "$70",
+         "name": "Purrfect",
+         "line": "Regular price at Kohl's, sometimes on sale",
+         "sound": "Have one already? Skip a second house",
+         "tone": "yellow",
+         "say": "Purrfect: seventy regular at Kohl's, sometimes on sale."
+        }
+       ],
+       "note": "Do Deluxe Rooms fit the Meow-mazing? We couldn't confirm.",
+       "outro": "Do Deluxe Rooms fit the Meow-mazing? We couldn't confirm it."
+      },
+      {
+       "type": "end",
+       "title": "What's in each box, side by side.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Which Gabby's Dollhouse is better?",
+       "say": "What's in each box: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-which-dollhouse",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "There are four big Gabby's Dollhouse houses, and two are sold as Meow-mazing. Printed eyes: about $25 at Walmart in our Nov 29 check, no batteries. Screen eyes (the Interactive): only a marketplace seller at Walmart, so no typical price. Purrfect: about $70 regular at Kohl's. Celebration: no typical price today. Go by the full name and the eyes. All four compared at everylittleroom.com/tt #giftguide #momsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T21:00:00Z",
+   "script": "TikTok cut of 2026-W47-answer-which-dollhouse (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Dollhouse guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents and grandparents",
+       "title": "Which Gabby's Dollhouse? From about $25.",
+       "sub": "There are four. Two share a name.",
+       "say": "Which Gabby's Dollhouse should you buy? They start at about twenty-five dollars, and two of the four share a name."
+      },
+      {
+       "type": "compare",
+       "title": "Two sold as Meow-mazing, about",
+       "items": [
+        {
+         "price": "$25",
+         "name": "Meow-mazing",
+         "line": "Printed eyes, no batteries",
+         "sound": "About $50 before Nov 23",
+         "tone": "green",
+         "say": "Meow-mazing with printed eyes: about twenty-five at Walmart. Start here."
+        },
+        {
+         "price": "Varies",
+         "name": "Meow-mazing Interactive",
+         "line": "Screen eyes, sounds, 3 AA batteries",
+         "sound": "Only a marketplace seller at Walmart",
+         "tone": "purple",
+         "say": "The Interactive one has screen eyes. No typical price today."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Which one is at home? Look at the eyes",
+       "items": [
+        {
+         "k": "Printed eyes",
+         "v": "The Meow-mazing.",
+         "tone": "green",
+         "say": "Printed eyes: the Meow-mazing."
+        },
+        {
+         "k": "Screen eyes that light up",
+         "v": "The Meow-mazing Interactive.",
+         "tone": "purple",
+         "say": "Screen eyes: the Interactive."
+        }
+       ]
+      },
+      {
+       "type": "compare",
+       "title": "The two older houses, about",
+       "items": [
+        {
+         "price": "$70",
+         "name": "Purrfect",
+         "line": "The 2021 original, with an elevator",
+         "sound": "Regular price at Kohl's",
+         "tone": "yellow",
+         "say": "Purrfect, the original: about seventy regular at Kohl's."
+        },
+        {
+         "price": "Varies",
+         "name": "Celebration",
+         "line": "A rainbow take on the Purrfect",
+         "sound": "No typical price today",
+         "tone": "red",
+         "say": "Celebration, a rainbow Purrfect."
+        }
+       ],
+       "note": "One at home already? Skip a second house.",
+       "outro": "One at home already? Skip a second house."
+      },
+      {
+       "type": "end",
+       "title": "All four, and what we couldn't confirm.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Which Gabby's Dollhouse is better?",
+       "say": "All four compared: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-lego-or-plastic",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "The LEGO Gabby's Dollhouse (10788) is 498 bricks, about $80 at LEGO, listed for ages 4 and up. The plastic Meow-mazing is over two feet tall, about $25 at Walmart in our Nov 29 check, listed for ages 3. Their rooms don't mix, so one house is plenty. Which one suits a 4, 5 or 6 year old: everylittleroom.com/tt #giftideas #grandparents\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T22:00:00Z",
+   "script": "TikTok cut of 2026-W47-answer-lego-or-plastic (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Gifts by age",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Before you pick a house",
+       "title": "The $80 LEGO house, or the $25 plastic one?",
+       "say": "The LEGO Gabby's Dollhouse at about eighty, or the plastic one at about twenty-five? They're different toys."
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$25",
+         "name": "Meow-mazing Dollhouse",
+         "line": "Plastic, over two feet tall",
+         "sound": "Walmart's listing says Ages 3",
+         "tone": "green",
+         "say": "The plastic Meow-mazing: about twenty-five at Walmart, listed for ages three."
+        },
+        {
+         "price": "$80",
+         "name": "LEGO Gabby's Dollhouse (10788)",
+         "line": "498 pieces, built from bricks",
+         "sound": "LEGO lists it for ages 4 and up",
+         "tone": "purple",
+         "say": "The LEGO house: about eighty, 498 pieces, ages four and up."
+        }
+       ],
+       "note": "Their rooms don't mix. One house is plenty.",
+       "outro": "Their rooms don't mix, so one house is plenty."
+      },
+      {
+       "type": "end",
+       "title": "What suits a 4, 5 or 6 year old.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: LEGO Gabby's Dollhouse sets",
+       "say": "LEGO or plastic, side by side: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-about-15-gift",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "About $15 to spend on a Gabby's Dollhouse gift? Three that fit: the musical cat-ear headband (about $15, batteries included), the Deluxe Creative Activity Set with 500+ pieces (about $15), or Cakey Cat's Fairy Kitchen, a 10-piece room set (about $17). The activity set already covers coloring, so skip a coloring book on top. One pick at each budget: everylittleroom.com/tt #giftideas #auntlife\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T23:00:00Z",
+   "script": "TikTok cut of 2026-W48-answer-about-15-gift (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "About $15",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Aunts, uncles and family friends",
+       "title": "A gift for about $15?",
+       "sub": "Three that fit the budget.",
+       "say": "Aunt or uncle, about fifteen dollars? Three that fit."
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$15",
+         "name": "Musical Ears",
+         "line": "The cat-ear headband, with music",
+         "sound": "Ages 3 and up, batteries included",
+         "tone": "green",
+         "say": "The cat-ear headband with music."
+        },
+        {
+         "price": "$15",
+         "name": "Activity set",
+         "line": "More than 500 pieces",
+         "sound": "Coloring and crafts",
+         "tone": "yellow",
+         "say": "The activity set, over five hundred pieces."
+        },
+        {
+         "price": "$17",
+         "name": "Room set",
+         "line": "Cakey Cat's Fairy Kitchen, 10 pieces",
+         "sound": "A small way to add a room",
+         "tone": "purple",
+         "say": "Or a small room set."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Before you wrap it",
+       "items": [
+        {
+         "k": "Coloring books",
+         "v": "The activity set already covers coloring.",
+         "tone": "yellow",
+         "say": "The activity set already covers coloring, so skip a coloring book on top."
+        },
+        {
+         "k": "Room sets",
+         "v": "The one two relatives most often buy twice.",
+         "tone": "red",
+         "say": "Room sets are what two relatives most often buy twice."
+        },
+        {
+         "k": "Batteries",
+         "v": "Check the box so it works on the day.",
+         "tone": "green",
+         "say": "And check for batteries."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "One pick at each budget.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Gabby's Dollhouse gifts by budget",
+       "say": "One pick at each budget: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-already-have",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Grandparents, aunts, uncles: before a Gabby's Dollhouse gift, ask the parents what is already at home. Figures and room sets are what two relatives most often buy twice, and one dollhouse is plenty (the LEGO house is a different toy). Anything that lights up needs batteries. Parents can mark what they have and text you one list, free and with no account: everylittleroom.com/tt #grandparents #giftideas\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T00:00:00Z",
+   "script": "TikTok cut of 2026-W47-answer-already-have (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Gift checklist",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Grandparents, read this first",
+       "title": "Before you spend $25 or $80",
+       "sub": "Ask what they already have.",
+       "say": "Before you spend twenty-five or eighty dollars on a Gabby's Dollhouse gift, ask what they already have."
+      },
+      {
+       "type": "facts",
+       "title": "What relatives buy twice",
+       "items": [
+        {
+         "k": "Figures and room sets",
+         "v": "What two relatives most often buy twice.",
+         "tone": "red",
+         "say": "Figures and room sets are what two relatives most often buy twice."
+        },
+        {
+         "k": "The dollhouse",
+         "v": "One is plenty. The LEGO house is a different toy.",
+         "tone": "yellow",
+         "say": "One dollhouse is plenty."
+        },
+        {
+         "k": "Lights or music",
+         "v": "Needs batteries. Check the box before you wrap it.",
+         "tone": "green",
+         "say": "And anything that lights up needs batteries."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "Ask the parents for their list.",
+       "sub": "They mark what's at home and text you one link.",
+       "cta": "everylittleroom.com/tt",
+       "site": "Free, no account",
+       "say": "Parents mark what's at home and text you one link. Free, no account: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-batteries",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "If a Gabby's Dollhouse gift lights up or plays music, check the box for batteries before you wrap it. The Dandelion Magic Gabby doll (about $30) and the Rainbow Light-Up Kitty Fairy plush (about $25) both light up. The Musical Ears list batteries included. The 6-volt bumper car (about $129) is a battery ride-on, so check how it charges. Every gift with what it needs: everylittleroom.com/tt #giftideas #parentsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T01:00:00Z",
+   "script": "TikTok cut of 2026-W50-answer-batteries (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Batteries",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Before you wrap it",
+       "title": "A $30 gift that needs batteries?",
+       "sub": "Check the box first.",
+       "say": "Spending thirty dollars on a gift that lights up? Check for batteries before you wrap it."
+      },
+      {
+       "type": "facts",
+       "title": "The rule",
+       "items": [
+        {
+         "k": "Lights or music",
+         "v": "If it lights up or plays music, check for batteries.",
+         "tone": "yellow",
+         "say": "If it lights up or plays music, check for batteries."
+        }
+       ]
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$30",
+         "name": "Dandelion Magic Gabby Doll",
+         "line": "Light-up wings",
+         "sound": "Batteries: check the box",
+         "tone": "purple",
+         "say": "The Dandelion doll, about thirty: light-up wings, so check the box."
+        },
+        {
+         "price": "$25",
+         "name": "Rainbow Light-Up Kitty Fairy Plush",
+         "line": "A soft toy that lights up",
+         "sound": "Batteries: check the box",
+         "tone": "green",
+         "say": "The light-up plush, about twenty-five: same check."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Two more to know",
+       "items": [
+        {
+         "k": "Musical Ears",
+         "v": "Batteries included, per the listing.",
+         "tone": "green",
+         "say": "The musical cat ears: batteries included, per the listing."
+        },
+        {
+         "k": "6-Volt Bumper Car",
+         "v": "A battery ride-on. Check how it charges.",
+         "tone": "red",
+         "say": "The bumper car is a six-volt battery ride-on: check how it charges."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "Every gift in the house, with what it needs.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: the house checklist",
+       "say": "Check the list: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-split-big-gift",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Relatives chipping in together? One big gift beats three small ones that overlap. Three worth splitting: Kitty Fairy's Flutter-riffic Playset (about $51 at Walmart, 12 pieces, which the maker says attaches to the big houses), the LEGO Gabby's Dollhouse, set 10788 (about $80 at LEGO, 498 pieces, listed for 4 and up) and the 6-volt bumper car (about $129 at Walmart, about 18 months to 4 years). Send the family one list so nobody buys it twice: everylittleroom.com/tt #grandparents #giftguide\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T02:00:00Z",
+   "script": "TikTok cut of 2026-W49-answer-split-big-gift (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "One big gift",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Grandparents, aunts and uncles together",
+       "title": "Chipping in on a $51 to $129 gift?",
+       "sub": "Three worth splitting.",
+       "say": "Relatives chipping in on one big gift, from about fifty to a hundred twenty-nine dollars? Three worth splitting."
+      },
+      {
+       "type": "facts",
+       "title": "Why split one",
+       "items": [
+        {
+         "k": "One big gift",
+         "v": "Beats three small ones that overlap.",
+         "tone": "green",
+         "say": "One big gift beats three small ones that overlap."
+        }
+       ]
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$51",
+         "name": "Kitty Fairy's Flutter-riffic Playset",
+         "line": "A 12-piece Fairylandia playset",
+         "sound": "Attaches to the big houses, per the maker",
+         "tone": "purple",
+         "say": "Kitty Fairy's Flutter-riffic playset, about fifty-one."
+        },
+        {
+         "price": "$80",
+         "name": "LEGO Gabby's Dollhouse",
+         "line": "Set 10788, 498 pieces",
+         "sound": "Listed for ages 4 and up",
+         "tone": "yellow",
+         "say": "The LEGO house, about eighty."
+        },
+        {
+         "price": "$129",
+         "name": "6-Volt Bumper Car",
+         "line": "A battery ride-on",
+         "sound": "About 18 months to 4 years",
+         "tone": "green",
+         "say": "The bumper car, about one hundred twenty-nine."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "One list for the family, so nobody buys it twice.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: the house checklist",
+       "say": "Send the family one list: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-fairylandia-start",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Starting a Fairylandia shelf: the Flutter Magic Fairy Playset (about $30), the Fairy-riffic Friends 6-pack (about $20, so about $3.30 a figure) and Cakey Cat's Fairy Kitchen (about $17). Do they attach to a big dollhouse? The maker says so for one Fairylandia playset, not for these, so treat them as stand-alone sets unless the box says otherwise. The rest of the line: everylittleroom.com/tt #giftideas #momsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T03:00:00Z",
+   "script": "TikTok cut of 2026-W47-answer-fairylandia-start (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Fairylandia guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents",
+       "title": "Fairylandia: where to start for $30?",
+       "sub": "The fairy world from season 13.",
+       "say": "Starting a Fairylandia shelf? The main playset is about thirty dollars."
+      },
+      {
+       "type": "list",
+       "title": "A first Fairylandia shelf",
+       "totalLabel": "All three, about",
+       "items": [
+        {
+         "label": "The main playset",
+         "name": "Flutter Magic Fairy Playset",
+         "price": 29.97,
+         "say": "The Flutter Magic playset, about thirty."
+        },
+        {
+         "label": "Six figures, about $3.30 each",
+         "name": "Fairy-riffic Friends 6-pack",
+         "price": 19.97,
+         "say": "Six friends in one box, about twenty."
+        },
+        {
+         "label": "A 10-piece room set",
+         "name": "Cakey Cat's Fairy Kitchen",
+         "price": 16.88,
+         "say": "One small room set, about sixteen."
+        }
+       ],
+       "outro": "All three, about sixty-seven dollars."
+      },
+      {
+       "type": "facts",
+       "title": "What we couldn't confirm",
+       "items": [
+        {
+         "k": "Do they attach to a big dollhouse?",
+         "v": "Not confirmed. Treat them as stand-alone sets unless the box says so.",
+         "tone": "red",
+         "say": "We couldn't confirm the fairy sets attach to the big dollhouses. Treat them as stand-alone."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "The rest of the line, and what overlaps.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: What is Fairylandia?",
+       "say": "The rest of the line: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-bedroom-theme",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "A Gabby's Dollhouse bedroom in four pieces: a twin reversible bed-in-a-bag (about $29), peel-and-stick wall decals (about $14), the MerCat plush shade lamp (about $25) and a plush cuddle pillow (about $17), about $85 together. Skip separate sheets: the bed-in-a-bag already has sheets and a pillowcase. The bedroom page, with what overlaps: everylittleroom.com/tt #parentsoftiktok #giftideas\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T04:00:00Z",
+   "script": "TikTok cut of 2026-W49-answer-bedroom-theme (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Bedroom",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Theming a child's room",
+       "title": "A Gabby's Dollhouse bedroom for about $85?",
+       "sub": "Start with the bed.",
+       "say": "A Gabby's Dollhouse bedroom? Four pieces come to about eighty-five dollars. Start with the bed."
+      },
+      {
+       "type": "list",
+       "title": "About what each costs",
+       "totalLabel": "All four, about",
+       "items": [
+        {
+         "label": "The big change",
+         "name": "Bed in a Bag, Twin",
+         "price": 28.81,
+         "say": "Bed in a bag, about twenty-nine."
+        },
+        {
+         "label": "Renter-friendly",
+         "name": "Peel and Stick Wall Decals",
+         "price": 14.13,
+         "say": "Wall decals, about fourteen."
+        },
+        {
+         "label": "15-inch lamp",
+         "name": "MerCat Plush Shade Lamp",
+         "price": 24.98,
+         "say": "The MerCat lamp, about twenty-five."
+        },
+        {
+         "label": "Pillow and plush",
+         "name": "Plush Cuddle Pillow Buddy",
+         "price": 16.88,
+         "say": "The cuddle pillow, about seventeen."
+        }
+       ],
+       "outro": "All four, about eighty-five dollars."
+      },
+      {
+       "type": "facts",
+       "title": "Skip this one",
+       "items": [
+        {
+         "k": "Separate sheets",
+         "v": "The bed-in-a-bag already includes sheets and a pillowcase.",
+         "tone": "red",
+         "say": "The bed in a bag already has sheets, so skip separate ones."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "The bedroom, with what overlaps.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Bedroom",
+       "say": "The bedroom list: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-first-book",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "One new Gabby's Dollhouse book beats a stack: Kitty School, a Level 1 reader (about $5), 5-Minute Stories (about $10) or the Goodnight fold-out board book (about $13). Think twice about the Groove-Along sound book: it has sound buttons. And the Gabby Tonie plays only on a Toniebox, sold separately. Every book in the reading nook: everylittleroom.com/tt #grandparents #giftideas\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T05:00:00Z",
+   "script": "TikTok cut of 2026-W49-answer-first-book (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Books",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "The cheapest room to fill",
+       "title": "A Gabby's Dollhouse book: $5 or $13?",
+       "sub": "One new title beats a stack.",
+       "say": "A Gabby's Dollhouse book, from about five dollars to about thirteen? One new title beats a stack."
+      },
+      {
+       "type": "compare",
+       "title": "About what each costs",
+       "items": [
+        {
+         "price": "$5",
+         "name": "Kitty School",
+         "line": "A Scholastic Level 1 reader",
+         "sound": "For kids starting to read alone",
+         "tone": "green",
+         "say": "A first reader, about five dollars."
+        },
+        {
+         "price": "$10",
+         "name": "5-Minute Stories",
+         "line": "A hardcover collection",
+         "sound": "One story at bedtime",
+         "tone": "purple",
+         "say": "Five-minute stories, about ten."
+        },
+        {
+         "price": "$13",
+         "name": "Goodnight Fold-Out Book",
+         "line": "A board book that opens out",
+         "sound": "Sturdy for younger kids",
+         "tone": "yellow",
+         "say": "The fold-out board book, about thirteen."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Think twice",
+       "items": [
+        {
+         "k": "The Groove-Along sound book",
+         "v": "It has sound buttons. You have been warned.",
+         "tone": "red",
+         "say": "The sound book has buttons. You have been warned."
+        },
+        {
+         "k": "The Gabby Tonie",
+         "v": "Works only with a Toniebox, sold separately.",
+         "tone": "yellow",
+         "say": "And the Tonie only works with a Toniebox."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "Every book in the reading nook.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Reading nook",
+       "say": "Every book: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-craft-kit",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "For a Gabby's Dollhouse craft gift, start with one big set: the Deluxe Creative Activity Set, 500+ pieces (about $15), plus the Pop-Eeze bracelets (about $7) if you want two. Think twice about a 5-in-1 coloring book (about $6), since the activity set covers coloring, and the Cool Maker bracelet maker (about $27): small beads, so check the age on the box. The craft room: everylittleroom.com/tt #giftideas #auntlife\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T06:00:00Z",
+   "script": "TikTok cut of 2026-W50-answer-craft-kit (D-076): same answer, prices re-checked against data/products.json on 2026-11-29, a hook with money in it, ending on everylittleroom.com/tt shown and said aloud.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Crafts",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "A rainy afternoon",
+       "title": "A $15 craft kit, or the $27 one?",
+       "sub": "Start with one big set.",
+       "say": "A craft gift: the fifteen-dollar kit or the twenty-seven-dollar one? Start with one big set."
+      },
+      {
+       "type": "list",
+       "title": "A craft gift, about",
+       "totalLabel": "Both, about",
+       "items": [
+        {
+         "label": "500+ pieces",
+         "name": "Deluxe Creative Activity Set",
+         "price": 14.99,
+         "say": "The activity set, over five hundred pieces, about fifteen."
+        },
+        {
+         "label": "Listed for ages 3 and up",
+         "name": "Pop-Eeze Bracelet Set",
+         "price": 7.16,
+         "say": "The Pop-Eeze bracelets, about seven, listed for three and up."
+        }
+       ],
+       "outro": "Both, about twenty-two dollars."
+      },
+      {
+       "type": "compare",
+       "title": "Think twice, about",
+       "items": [
+        {
+         "price": "$6",
+         "name": "5-in-1 Coloring Book",
+         "line": "144 pages",
+         "sound": "Overlaps the activity set",
+         "tone": "yellow",
+         "say": "The coloring book, about six, overlaps the activity set."
+        },
+        {
+         "price": "$27",
+         "name": "Cool Maker Bracelet Maker",
+         "line": "170 beads",
+         "sound": "Small beads: check the age on the box",
+         "tone": "red",
+         "say": "The Cool Maker kit, about twenty-seven: small beads, so check the age on the box."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "The craft room, with what overlaps.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Craft room",
+       "say": "The craft room: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
   }
  ]
 }
