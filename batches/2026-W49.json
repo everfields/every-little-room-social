@@ -1537,6 +1537,293 @@
     "generated": false,
     "realistic": false
    }
+  },
+  {
+   "id": "2026-W49-answer-long-danny-go-toys",
+   "format": "answer",
+   "networks": [
+    "youtube"
+   ],
+   "options": {
+    "long_form": true
+   },
+   "title": "Danny Go! toys for Christmas: what exists, where to buy, about $5 to $40",
+   "caption": "Danny Go! was the #5 (Season 2) and #9 (Season 1) TV show on Netflix in the US in the week ending November 22, 2026. Just Play is its master toy partner: its first three toys launched in November 2025 at suggested prices of $24.97 (Color Beat Drumsticks), $34.97 (Music Mix-Up Boombox) and $34.97 (Lava Adventure Game), ages 3+. On November 29, Target listed eleven Danny Go! toys from about $5 to about $40. We could not read Walmart's page that day, and we never show an Amazon price.\n\nEvery Danny Go! toy we found, store by store, with the dates we checked: https://everylittleroom.com/guides/danny-go-toys?utm_source=youtube&utm_medium=video&utm_campaign=long\n\nWe have not tested these toys ourselves; facts are from the makers' and the stores' listings. Independent site for parents and relatives, not affiliated with Danny Go!, Netflix or Just Play. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "link": "https://everylittleroom.com/guides/danny-go-toys?utm_source=youtube&utm_medium=video&utm_campaign=long",
+   "earliest": "2026-11-14T02:30:00Z",
+   "latest": "2026-12-24T00:00:00Z",
+   "script": "Shopping for a Danny Go! fan this Christmas? The toys we found run from about five to forty dollars. Here is which Danny Go! toys exist, who makes them, where we found them, and about what they cost, with the date we checked each one, and what we could not confirm. / Danny Go! started on YouTube in 2019, for children three to seven. / Its first five episodes came to Netflix on April sixth, 2026, and six more on August twenty fourth. / In the week ending November twenty second, its second season was the number five TV show on Netflix in the US, and its first season number nine. / Just Play is the show's master toy partner. Its first three toys came out in November 2025. The Color Beat Drumsticks, at a suggested twenty four ninety seven. / The Music Mix-Up Boombox, thirty four ninety seven. / And the Lava Adventure Game, thirty four ninety seven, with thirteen pieces and a twenty seven inch tunnel. / Each is listed for ages three and up. Those are the maker's launch prices, not what a store asks today. / So what do stores ask? On November twenty ninth, Target asked about twenty one dollars for the boombox, below its launch price. / And about fifteen for the Dance With Danny interactive plush, against a regular price of twenty five. It plays two songs when you squeeze it, and its batteries are included. / Store prices change, so check Target's price before you buy. / Just Play said more would come in 2026. Its page now also lists a Dancing Robot, an interactive plush and a lava rock game, / a sing along mic, a music mat and two hats, all with no prices or dates. / We found no announcement that dates them, so we can't tell you which are new this year. / Target's search page had the Dancing Robot at about forty dollars, / the drumsticks at about sixteen, / and the Dance and Go music mat at about nineteen. That page did not show stock. / For a smaller gift: a collectible mini figure at about five dollars, / the sing along mic, six dollars that day, thirteen regular, / and the aviator hat, about eleven. / Counting the plush and the boombox, Target listed eleven Danny Go! toys on November twenty ninth, from four ninety nine to thirty nine ninety nine. / The Lava Adventure Game was not on Target's page that day. ToyWiz, another store, had it at about thirty dollars. / Walmart took the pre-orders for the first three toys. Its page turned our read away on November twenty ninth, so we give no Walmart price. / A web search showed Amazon listings for the drumsticks, the boombox, the lava game, the plush and the music mat. We don't open Amazon's pages, so check the price and stock there. / There are Danny Go! Pocket Tonies too: two packs called Dance Party and Adventure Beats, about thirteen dollars each, and a four pack. We saw them only in search results. / They are listed for ages five and up, older than the other toys. / Tonies' own pages turned our read away, so check which Toniebox they play on before you buy. / What we could not confirm: who makes the jumbo head, the mini figure and the craft kit at Target, / whether Target's Hot Hot Lave Game is Just Play's lava rock game, / and a US date for a third season. When any of it is announced, it goes on our guide. / One more thing. A Danny Go! toy is an easy pick, so two relatives can buy the same boombox. Ask the parents what is at home before you order. / Every Danny Go! toy we found, store by store, with the dates we checked, is in our guide. The link is in the description.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1,
+    "spec": {
+     "tag": "Danny Go! toys",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "A Danny Go! fan on your list?",
+       "title": "Which Danny Go! toys can you buy?",
+       "sub": "About $5 to $40, store by store.",
+       "say": "Shopping for a Danny Go! fan this Christmas? The toys we found run from about five to forty dollars. Here is which Danny Go! toys exist, who makes them, where we found them, and about what they cost, with the date we checked each one, and what we could not confirm."
+      },
+      {
+       "type": "facts",
+       "title": "The show, in three lines",
+       "items": [
+        {
+         "k": "On YouTube since 2019",
+         "v": "Made for children 3 to 7.",
+         "tone": "purple",
+         "say": "Danny Go! started on YouTube in 2019, for children three to seven."
+        },
+        {
+         "k": "On Netflix since April 6, 2026",
+         "v": "Six more episodes on Aug 24.",
+         "tone": "green",
+         "say": "Its first five episodes came to Netflix on April sixth, 2026, and six more on August twenty fourth."
+        },
+        {
+         "k": "#5 and #9 on Netflix US TV",
+         "v": "Seasons 2 and 1, week to Nov 22.",
+         "tone": "yellow",
+         "say": "In the week ending November twenty second, its second season was the number five TV show on Netflix in the US, and its first season number nine."
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "title": "The first three toys, launch prices",
+       "totalLabel": "All three, at launch prices",
+       "note": "Just Play's suggested prices, November 2025. Ages 3+.",
+       "items": [
+        {
+         "label": "Drums",
+         "name": "Color Beat Drumsticks",
+         "price": 24.97,
+         "say": "Just Play is the show's master toy partner. Its first three toys came out in November 2025. The Color Beat Drumsticks, at a suggested twenty four ninety seven."
+        },
+        {
+         "label": "Music",
+         "name": "Music Mix-Up Boombox",
+         "price": 34.97,
+         "say": "The Music Mix-Up Boombox, thirty four ninety seven."
+        },
+        {
+         "label": "Game",
+         "name": "Lava Adventure Game",
+         "price": 34.97,
+         "say": "And the Lava Adventure Game, thirty four ninety seven, with thirteen pieces and a twenty seven inch tunnel."
+        }
+       ],
+       "outro": "Each is listed for ages three and up. Those are the maker's launch prices, not what a store asks today."
+      },
+      {
+       "type": "compare",
+       "title": "At Target on Nov 29, about",
+       "items": [
+        {
+         "price": "$21",
+         "name": "Music Mix-Up Boombox",
+         "line": "Launch price $34.97. By Just Play.",
+         "sound": "Target product page",
+         "tone": "green",
+         "say": "So what do stores ask? On November twenty ninth, Target asked about twenty one dollars for the boombox, below its launch price."
+        },
+        {
+         "price": "$15",
+         "name": "Dance With Danny Plush",
+         "line": "Plays two songs; batteries in.",
+         "sound": "Regular price $24.99",
+         "tone": "yellow",
+         "say": "And about fifteen for the Dance With Danny interactive plush, against a regular price of twenty five. It plays two songs when you squeeze it, and its batteries are included."
+        }
+       ],
+       "note": "Prices change. Check Target before you buy.",
+       "outro": "Store prices change, so check Target's price before you buy."
+      },
+      {
+       "type": "facts",
+       "title": "More on Just Play's page",
+       "items": [
+        {
+         "k": "Toys and games",
+         "v": "Dancing Robot, interactive plush, lava rock game.",
+         "tone": "purple",
+         "say": "Just Play said more would come in 2026. Its page now also lists a Dancing Robot, an interactive plush and a lava rock game,"
+        },
+        {
+         "k": "Music and hats",
+         "v": "Sing Along Mic, music mat, two hats.",
+         "tone": "green",
+         "say": "a sing along mic, a music mat and two hats, all with no prices or dates."
+        },
+        {
+         "k": "No dates found",
+         "v": "No announcement dates them.",
+         "tone": "red",
+         "say": "We found no announcement that dates them, so we can't tell you which are new this year."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Target's search page, Nov 29, about",
+       "items": [
+        {
+         "k": "$40: Dancing Robot",
+         "v": "New at Target.",
+         "tone": "purple",
+         "say": "Target's search page had the Dancing Robot at about forty dollars,"
+        },
+        {
+         "k": "$16: Color Beat Drumsticks",
+         "v": "The launch price was $24.97.",
+         "tone": "green",
+         "say": "the drumsticks at about sixteen,"
+        },
+        {
+         "k": "$19: Dance & Go! Music Mat",
+         "v": "Stock not shown on that page.",
+         "tone": "yellow",
+         "say": "and the Dance and Go music mat at about nineteen. That page did not show stock."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Small gifts on the same page",
+       "items": [
+        {
+         "k": "$5: Collectible Mini Figure",
+         "v": "New at Target; no maker named.",
+         "tone": "green",
+         "say": "For a smaller gift: a collectible mini figure at about five dollars,"
+        },
+        {
+         "k": "$6 to $13: Sing Along Mic",
+         "v": "Its regular price was $12.99.",
+         "tone": "yellow",
+         "say": "the sing along mic, six dollars that day, thirteen regular,"
+        },
+        {
+         "k": "$11: Aviator Hat",
+         "v": "Listed by Just Play too.",
+         "tone": "purple",
+         "say": "and the aviator hat, about eleven."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Eleven toys, $4.99 to $39.99",
+       "items": [
+        {
+         "k": "Target's count, Nov 29",
+         "v": "Eleven Danny Go! toys, from $4.99 to $39.99.",
+         "tone": "green",
+         "say": "Counting the plush and the boombox, Target listed eleven Danny Go! toys on November twenty ninth, from four ninety nine to thirty nine ninety nine."
+        },
+        {
+         "k": "Not at Target that day",
+         "v": "The Lava Adventure Game. ToyWiz had it at about $30.",
+         "tone": "red",
+         "say": "The Lava Adventure Game was not on Target's page that day. ToyWiz, another store, had it at about thirty dollars."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Walmart and Amazon",
+       "items": [
+        {
+         "k": "Walmart",
+         "v": "Took the launch pre-orders. Its page turned our read away on Nov 29.",
+         "tone": "yellow",
+         "say": "Walmart took the pre-orders for the first three toys. Its page turned our read away on November twenty ninth, so we give no Walmart price."
+        },
+        {
+         "k": "Amazon",
+         "v": "Listings for the drums, boombox, lava game, plush and mat. Check price there.",
+         "tone": "purple",
+         "say": "A web search showed Amazon listings for the drumsticks, the boombox, the lava game, the plush and the music mat. We don't open Amazon's pages, so check the price and stock there."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Danny Go! Tonies",
+       "items": [
+        {
+         "k": "Two 2-packs and a 4-pack",
+         "v": "About $13 a 2-pack. Seen in search results only.",
+         "tone": "purple",
+         "say": "There are Danny Go! Pocket Tonies too: two packs called Dance Party and Adventure Beats, about thirteen dollars each, and a four pack. We saw them only in search results."
+        },
+        {
+         "k": "Ages 5 and up",
+         "v": "Older than the other toys, 3+.",
+         "tone": "yellow",
+         "say": "They are listed for ages five and up, older than the other toys."
+        },
+        {
+         "k": "Check the box first",
+         "v": "Which Toniebox? We couldn't read it.",
+         "tone": "red",
+         "say": "Tonies' own pages turned our read away, so check which Toniebox they play on before you buy."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "What we could not confirm",
+       "items": [
+        {
+         "k": "Who makes three of them",
+         "v": "Jumbo Head, mini figure, craft kit.",
+         "tone": "red",
+         "say": "What we could not confirm: who makes the jumbo head, the mini figure and the craft kit at Target,"
+        },
+        {
+         "k": "A lava game, two names",
+         "v": "Target's Hot Hot Lave Game may be Just Play's.",
+         "tone": "yellow",
+         "say": "whether Target's Hot Hot Lave Game is Just Play's lava rock game,"
+        },
+        {
+         "k": "A third season",
+         "v": "No US date found.",
+         "tone": "purple",
+         "say": "and a US date for a third season. When any of it is announced, it goes on our guide."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Two relatives, one boombox?",
+       "items": [
+        {
+         "k": "Ask the parents first",
+         "v": "Two relatives can easily buy the same toy. Ask what is at home.",
+         "tone": "green",
+         "say": "One more thing. A Danny Go! toy is an easy pick, so two relatives can buy the same boombox. Ask the parents what is at home before you order."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "Every Danny Go! toy, store by store",
+       "sub": "Danny Go! toys: where to buy",
+       "cta": "Link in the description",
+       "site": "everylittleroom.com",
+       "say": "Every Danny Go! toy we found, store by store, with the dates we checked, is in our guide. The link is in the description."
+      }
+     ]
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
   }
  ]
 }
