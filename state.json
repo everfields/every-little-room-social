@@ -7,7 +7,8 @@
       "title": "a batch is waiting to render"
     },
     "quarantine": {
-      "cleared": false,
+      "cleared": true,
+      "cleared_at": "2026-11-29T23:55:03Z",
       "sent_at": "2026-11-29T22:39:58Z",
       "title": "intake quarantined 1 post(s)"
     },
