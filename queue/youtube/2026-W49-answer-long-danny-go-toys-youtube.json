@@ -1,0 +1,25 @@
+{
+  "id": "2026-W49-answer-long-danny-go-toys-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W49",
+  "media": {
+    "file": "2026-W49-answer-long-danny-go-toys.mp4",
+    "sha256": "9a717200faa2334a9d6f987b8a03cd2dbec48c488fa69d64297493a0c6b623e2",
+    "kind": "video"
+  },
+  "caption": "Danny Go! was the #5 (Season 2) and #9 (Season 1) TV show on Netflix in the US in the week ending November 22, 2026. Just Play is its master toy partner: its first three toys launched in November 2025 at suggested prices of $24.97 (Color Beat Drumsticks), $34.97 (Music Mix-Up Boombox) and $34.97 (Lava Adventure Game), ages 3+. On November 29, Target listed eleven Danny Go! toys from about $5 to about $40. We could not read Walmart's page that day, and we never show an Amazon price.\n\nEvery Danny Go! toy we found, store by store, with the dates we checked: https://everylittleroom.com/guides/danny-go-toys?utm_source=youtube&utm_medium=video&utm_campaign=long\n\nWe have not tested these toys ourselves; facts are from the makers' and the stores' listings. Independent site for parents and relatives, not affiliated with Danny Go!, Netflix or Just Play. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Danny Go! toys for Christmas: what exists, where to buy, about $5 to $40",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-14T02:30:00Z",
+  "latest": "2026-12-24T00:00:00Z",
+  "options": {
+    "long_form": true
+  }
+}
