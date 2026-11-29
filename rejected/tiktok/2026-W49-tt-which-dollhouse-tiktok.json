@@ -29,7 +29,7 @@
       "duration_s": 36.6,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 3576806
     },
@@ -40,5 +40,9 @@
       "27684f2f03001201",
       "6c000b4b5b002700"
     ]
+  },
+  "rejected": {
+    "at": "2026-11-29T19:59:34.262Z",
+    "why": "Interactive store line overtaken by the 2026-11-28 snapshot (Walmart's own listing, out of stock); replaced by 2026-W49-tt-which-dollhouse-nov29"
   }
 }
