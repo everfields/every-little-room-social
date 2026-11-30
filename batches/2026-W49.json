@@ -1298,6 +1298,263 @@
     "generated": false,
     "realistic": false
    }
+  },
+  {
+   "id": "2026-W49-tt-purrfect-or-meowmazing-nov30",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Purrfect or Meow-mazing? Only one has a price we can give you today. The Meow-mazing with printed eyes was about $25 at Walmart in our Nov 29 check (about $50 before), and it needs no batteries. The Purrfect, the 2021 original with the Cat-A-Vator elevator, has no typical price right now: Walmart's only listing was a marketplace seller's, about $127 on Nov 29. Whether Deluxe Rooms fit the Meow-mazing, we couldn't confirm. Both side by side at everylittleroom.com/tt #giftideas #parentsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T20:00:00Z",
+   "script": "Rewrite of the withdrawn 2026-W49-tt-purrfect-or-meowmazing (D-084, agenda 045b): the Purrfect's undated '$70 at Kohl's' is gone; it now says what the guide says on 2026-11-30 (no typical price; Walmart marketplace-only about $127 on Nov 29). Meow-mazing $25 (n1, Walmart, checked 2026-11-29, was 49.97). Ends on everylittleroom.com/tt shown and said aloud. Facts card holds three lines (eyes, batteries, rooms) so its frames keep distance from the which-dollhouse post (hash-sim 2026-11-30).",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Dollhouse guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents and grandparents",
+       "title": "Purrfect or Meow-mazing? One is about $25.",
+       "sub": "The other has no typical price today.",
+       "say": "Purrfect or Meow-mazing? One is about twenty-five dollars. The other has no typical price today."
+      },
+      {
+       "type": "facts",
+       "title": "How to tell them apart",
+       "items": [
+        {
+         "k": "Eyes",
+         "v": "Meow-mazing: printed, change as you move.",
+         "tone": "green",
+         "say": "The Meow-mazing has printed eyes that change as you move."
+        },
+        {
+         "k": "Batteries",
+         "v": "Purrfect: 3 AAA, not included. Meow-mazing: none.",
+         "tone": "yellow",
+         "say": "The Purrfect takes three AAA batteries. The Meow-mazing takes none."
+        },
+        {
+         "k": "Rooms",
+         "v": "Seven each. The Purrfect's are on four floors.",
+         "tone": "purple",
+         "say": "Both have seven rooms. The Purrfect's are on four floors, with the Cat-A-Vator."
+        }
+       ]
+      },
+      {
+       "type": "compare",
+       "title": "What each costs today",
+       "items": [
+        {
+         "price": "$25",
+         "name": "Meow-mazing",
+         "line": "At Walmart, about $50 before",
+         "sound": "Start here if you have none",
+         "tone": "green",
+         "say": "Meow-mazing: about twenty-five at Walmart, down from about fifty."
+        },
+        {
+         "price": "Varies",
+         "name": "Purrfect",
+         "line": "Only a marketplace seller at Walmart",
+         "sound": "About $127 there on Nov 29",
+         "tone": "yellow",
+         "say": "Purrfect: only a marketplace seller at Walmart, about a hundred and twenty-seven. No typical price."
+        }
+       ],
+       "note": "Do Deluxe Rooms fit the Meow-mazing? We couldn't confirm.",
+       "outro": "Do Deluxe Rooms fit the Meow-mazing? We couldn't confirm it."
+      },
+      {
+       "type": "end",
+       "title": "What's in each box, side by side.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Which Gabby's Dollhouse is better?",
+       "say": "What's in each box: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-which-dollhouse-nov30",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Four big Gabby's Dollhouse houses, and only one has a typical price we can give today: the Meow-mazing with printed eyes, about $25 at Walmart in our Nov 29 check, no batteries. The Interactive (screen eyes) and the Celebration: Walmart's own listings showed out of stock on Nov 29. The Purrfect: only a marketplace seller at Walmart. Two are sold as Meow-mazing, so check the full name and the eyes before you pay. All four at everylittleroom.com/tt #giftguide #momsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-29T21:00:00Z",
+   "script": "Rewrite of the withdrawn 2026-W49-tt-which-dollhouse-nov29 (D-084, agenda 045b): the Purrfect card's undated '$70 regular at Kohl's' is replaced by the guide's 2026-11-30 line (marketplace seller only at Walmart, no typical price); the Celebration's sub-line now says what the guide says (Walmart's own listing out of stock Nov 29, n69). Ends on everylittleroom.com/tt shown and said aloud. All four houses on one compare card (hash-sim 2026-11-30: the two-card layout sat 9.8 from the Purrfect post).",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Dollhouse guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents and grandparents",
+       "title": "Which Gabby's Dollhouse? Only one has a price.",
+       "sub": "Of the four, one is about $25 today.",
+       "say": "Which Gabby's Dollhouse should you buy? Of the four, only one has a typical price we can give today: about twenty-five dollars."
+      },
+      {
+       "type": "compare",
+       "title": "All four, today",
+       "items": [
+        {
+         "price": "$25",
+         "name": "Meow-mazing",
+         "line": "Printed eyes, no batteries",
+         "sound": "About $50 before Nov 23",
+         "tone": "green",
+         "say": "Meow-mazing with printed eyes: about twenty-five at Walmart. Start here."
+        },
+        {
+         "price": "Varies",
+         "name": "Meow-mazing Interactive",
+         "line": "Screen eyes, sounds",
+         "sound": "Out of stock at Walmart on Nov 29",
+         "tone": "purple",
+         "say": "The Interactive one has screen eyes. Out of stock at Walmart."
+        },
+        {
+         "price": "Varies",
+         "name": "Purrfect",
+         "line": "The 2021 original",
+         "sound": "Only a marketplace seller at Walmart",
+         "tone": "yellow",
+         "say": "Purrfect, the original: only a marketplace seller at Walmart."
+        },
+        {
+         "price": "Varies",
+         "name": "Celebration",
+         "line": "A rainbow Purrfect",
+         "sound": "Out of stock at Walmart on Nov 29",
+         "tone": "red",
+         "say": "Celebration, a rainbow Purrfect: out of stock at Walmart."
+        }
+       ]
+      },
+      {
+       "type": "facts",
+       "title": "Which one is at home? Look at the eyes",
+       "items": [
+        {
+         "k": "Printed eyes",
+         "v": "The Meow-mazing.",
+         "tone": "green",
+         "say": "Printed eyes: the Meow-mazing."
+        },
+        {
+         "k": "Screen eyes that light up",
+         "v": "The Meow-mazing Interactive.",
+         "tone": "purple",
+         "say": "Screen eyes: the Interactive."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "All four, and what we couldn't confirm.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: Which Gabby's Dollhouse is better?",
+       "say": "One at home already? Skip a second house. All four compared: every little room dot com slash T T.",
+       "sub": "One at home already? Skip a second house."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
+  },
+  {
+   "id": "2026-W49-tt-fairylandia-start-nov30",
+   "format": "answer",
+   "networks": [
+    "tiktok"
+   ],
+   "caption": "Starting a Fairylandia shelf: the Flutter Magic Fairy Playset (about $30), the Fairy-riffic Friends 6-pack (about $20, so about $3.30 a figure) and Cakey Cat's Fairy Kitchen (about $17). Do they attach to a big dollhouse? The maker says so for one Fairylandia playset, not for these, so treat them as stand-alone sets unless the box says otherwise. The rest of the line: everylittleroom.com/tt #giftideas #momsoftiktok\n\nTypical US store prices from our Nov 29 check. Independent parents' site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+   "earliest": "2026-11-30T03:00:00Z",
+   "script": "Fix of 2026-W49-tt-fairylandia-start (D-084): the Fairy Kitchen line says \"about seventeen\", as its card ($16.88 rounds to $17) and the caption do. Otherwise the same TikTok cut of 2026-W47-answer-fairylandia-start (D-076), prices as in data/products.json on 2026-11-29.",
+   "prompts": {
+    "voice": "af_heart",
+    "speed": 1.1,
+    "spec": {
+     "tag": "Fairylandia guide",
+     "scenes": [
+      {
+       "type": "hook",
+       "kicker": "Parents",
+       "title": "Fairylandia: where to start for $30?",
+       "sub": "The fairy world from season 13.",
+       "say": "Starting a Fairylandia shelf? The main playset is about thirty dollars."
+      },
+      {
+       "type": "list",
+       "title": "A first Fairylandia shelf",
+       "totalLabel": "All three, about",
+       "items": [
+        {
+         "label": "The main playset",
+         "name": "Flutter Magic Fairy Playset",
+         "price": 29.97,
+         "say": "The Flutter Magic playset, about thirty."
+        },
+        {
+         "label": "Six figures, about $3.30 each",
+         "name": "Fairy-riffic Friends 6-pack",
+         "price": 19.97,
+         "say": "Six friends in one box, about twenty."
+        },
+        {
+         "label": "A 10-piece room set",
+         "name": "Cakey Cat's Fairy Kitchen",
+         "price": 16.88,
+         "say": "One small room set, about seventeen."
+        }
+       ],
+       "outro": "All three, about sixty-seven dollars."
+      },
+      {
+       "type": "facts",
+       "title": "What we couldn't confirm",
+       "items": [
+        {
+         "k": "Do they attach to a big dollhouse?",
+         "v": "Not confirmed. Treat them as stand-alone sets unless the box says so.",
+         "tone": "red",
+         "say": "We couldn't confirm the fairy sets attach to the big dollhouses. Treat them as stand-alone."
+        }
+       ]
+      },
+      {
+       "type": "end",
+       "title": "The rest of the line, and what overlaps.",
+       "cta": "everylittleroom.com/tt",
+       "site": "On the home page: What is Fairylandia?",
+       "say": "The rest of the line: every little room dot com slash T T."
+      }
+     ],
+     "fine": "For parents and relatives. Prices are typical US store prices from our Nov 29 check, not a store's price today. Independent site, not affiliated with the show or its makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases."
+    }
+   },
+   "ai": {
+    "generated": false,
+    "realistic": false
+   }
   }
  ]
 }
