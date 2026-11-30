@@ -29,7 +29,7 @@
       "duration_s": 25.9,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 2646389
     },
@@ -40,5 +40,10 @@
       "6d125b0000001200",
       "64c2775a2e002f00"
     ]
+  },
+  "archived": {
+    "at": "2026-11-30T07:29:00Z",
+    "unposted": true,
+    "why": "stale: Fairy Kitchen now $16.88 (n15), total about $67 not $66; end card names the advent calendar (n13), marketplace-only in data/products.json of 2026-11-29 (social run 2611300824, D-084)"
   }
 }

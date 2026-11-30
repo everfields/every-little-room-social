@@ -29,7 +29,7 @@
       "duration_s": 36.6,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 3570956
     },
@@ -40,5 +40,9 @@
       "27684f2f03001201",
       "6c000b4b5b002700"
     ]
+  },
+  "rejected": {
+    "at": "2026-11-30T07:30:09.646Z",
+    "why": "the Purrfect's about $70 regular at Kohl's has no dated store snapshot behind it (docs/research/2026-11-23-dollhouse-compatibility.md dates that price to a 2024 Wayback copy; n68 is marketplace-only in data/products.json of 2026-11-29 (social run 2611300824, D-084)); rewritten after the catalog settles the guide's line"
   }
 }

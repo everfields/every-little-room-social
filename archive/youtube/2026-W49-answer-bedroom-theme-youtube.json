@@ -29,7 +29,7 @@
       "duration_s": 25.8,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 2407946
     },
@@ -40,5 +40,10 @@
       "38361f0000000800",
       "78004f4a30004600"
     ]
+  },
+  "archived": {
+    "at": "2026-11-30T07:29:00Z",
+    "unposted": true,
+    "why": "stale: three items out of stock at Walmart (n26, n28, n29 gone) in data/products.json of 2026-11-29 (social run 2611300824, D-084)"
   }
 }
