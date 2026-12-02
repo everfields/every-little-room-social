@@ -1,18 +1,18 @@
 {
   "networks": {
     "youtube": {
-      "posts_with_numbers": 14,
-      "floor": 34.0,
+      "posts_with_numbers": 16,
+      "floor": 24.5,
       "formats": {
         "answer": {
-          "posts": 14,
-          "median_views": 34.0,
-          "best_views": 88,
-          "best_vs_floor": 2.59,
+          "posts": 16,
+          "median_views": 24.5,
+          "best_views": 93,
+          "best_vs_floor": 3.8,
           "state": "live"
         }
       }
     }
   },
-  "at": "2026-12-01T05:55:25Z"
+  "at": "2026-12-02T03:08:22Z"
 }

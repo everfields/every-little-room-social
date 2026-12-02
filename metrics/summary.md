@@ -1,12 +1,12 @@
-# Social numbers (2026-12-01T05:55:25Z)
+# Social numbers (2026-12-02T03:08:22Z)
 
 A blank is a number the network did not give, never a zero.
 
 ## youtube
 
-- posts with numbers: 14; floor (median of the last 20): 34.0
+- posts with numbers: 16; floor (median of the last 20): 24.5
 - followers: 0; follows per 1,000 views (7 days): 
 
 | Format | Posts | Median views | Best | Best ÷ floor | State |
 |---|---|---|---|---|---|
-| answer | 14 | 34.0 | 88 | 2.59 | live |
+| answer | 16 | 24.5 | 93 | 3.8 | live |
