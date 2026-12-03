@@ -5,7 +5,7 @@
   "batch": "2026-W49",
   "media": {
     "file": "2026-W49-answer-first-book.mp4",
-    "sha256": "d892d11ff4305b8695596744895c68e8c86c3529be87775893b97a95d1e6eec6",
+    "sha256": "3c170dacf0dd4e7243b6427ae2b4dbbf52bec4b461b58a3e4917250c1b880927",
     "kind": "video"
   },
   "caption": "The reading nook is the cheapest room in the house to fill. Three Gabby's Dollhouse books at about $5, $10 and $13, and two to think twice about. https://everylittleroom.com/room/reading-nook?utm_source=youtube&utm_medium=short&utm_campaign=answer Independent parents' site, not affiliated with the show. Prices are typical US store prices from our dated checks. As an Amazon Associate we earn from qualifying purchases.",
@@ -31,7 +31,7 @@
       "pix_fmt": "yuv420p",
       "fps": 30.0,
       "audio_codec": "aac",
-      "bytes": 2301000
+      "bytes": 2218075
     },
     "phash": [
       "70007f234a000080",

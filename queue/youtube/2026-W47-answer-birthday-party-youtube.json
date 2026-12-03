@@ -5,7 +5,7 @@
   "batch": "2026-W47",
   "media": {
     "file": "2026-W47-answer-birthday-party.mp4",
-    "sha256": "d1d01d76d36363773afc75c5780cb2aaecb33e89d9d2d65a299becb31ce490a4",
+    "sha256": "bcf93ffdb9da6158c741f9291f87f3c2f917fd865e3df6d1aa620ac30581afd7",
     "kind": "video"
   },
   "caption": "A Gabby's Dollhouse birthday for 3 to 6 year olds: when to call the bakery, one craft set for the whole group, a favor that gets used, and what it comes to. https://everylittleroom.com/guides/gabbys-dollhouse-birthday-party?utm_source=youtube&utm_medium=short&utm_campaign=answer Independent parents' site, not affiliated with the show. Prices are typical US store prices from our dated checks. As an Amazon Associate we earn from qualifying purchases.",
@@ -31,7 +31,7 @@
       "pix_fmt": "yuv420p",
       "fps": 30.0,
       "audio_codec": "aac",
-      "bytes": 2707482
+      "bytes": 2661146
     },
     "phash": [
       "78203c377800a092",

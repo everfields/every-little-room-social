@@ -5,7 +5,7 @@
   "batch": "2026-W47",
   "media": {
     "file": "2026-W47-answer-which-dollhouse.mp4",
-    "sha256": "4ff8893c5d71b1170232efea1cf39a1cc170971978b4fd52cbe4e0ca2b3f5f64",
+    "sha256": "46a6b59cb60832853bb18a8bdb5dfd4c981e8ee5f755c26c285157f8ad30371b",
     "kind": "video"
   },
   "caption": "Which Gabby's Dollhouse to buy: Meow-mazing (about $50), Purrfect (about $70 regular) or Celebration, and what we couldn't confirm. https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=answer Independent parents' site, not affiliated with the show. Prices are typical US store prices from our dated checks. As an Amazon Associate we earn from qualifying purchases.",
@@ -31,7 +31,7 @@
       "pix_fmt": "yuv420p",
       "fps": 30.0,
       "audio_codec": "aac",
-      "bytes": 2239087
+      "bytes": 2203384
     },
     "phash": [
       "6c582f5b5100a452",

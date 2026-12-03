@@ -5,7 +5,7 @@
   "batch": "2026-W50",
   "media": {
     "file": "2026-W50-answer-craft-kit.mp4",
-    "sha256": "3cfc8b3e067a07a64e80fb845f7d8c3c50c267b0b97c1017f1b98a10e5615e9d",
+    "sha256": "e55bc049822ee7b9d67f83834ff70fb5f97bd8fa2760161a4a4766a89b58d4e7",
     "kind": "video"
   },
   "caption": "A Gabby's Dollhouse craft gift for a rainy afternoon: the 500-piece activity set and the simple Pop-Eeze bracelets, about what each costs, and two to think twice about: a coloring book that overlaps the set, and a bead kit with 170 small beads. https://everylittleroom.com/room/craft-room?utm_source=youtube&utm_medium=short&utm_campaign=answer Independent parents' site, not affiliated with the show. Prices are typical US store prices from our dated checks. As an Amazon Associate we earn from qualifying purchases.",
@@ -31,7 +31,7 @@
       "pix_fmt": "yuv420p",
       "fps": 30.0,
       "audio_codec": "aac",
-      "bytes": 2675103
+      "bytes": 2557291
     },
     "phash": [
       "7000306b00000000",
