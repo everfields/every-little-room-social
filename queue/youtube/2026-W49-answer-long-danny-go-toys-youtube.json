@@ -1,0 +1,48 @@
+{
+  "id": "2026-W49-answer-long-danny-go-toys-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W49",
+  "media": {
+    "file": "2026-W49-answer-long-danny-go-toys.mp4",
+    "sha256": "113c2fbf2dc2305b5417636edd1aca6172d10ebf64b4184b9fd9043e5442ff78",
+    "kind": "video"
+  },
+  "caption": "In the week ending November 22, 2026, Danny Go! Season 2 was the fifth TV show on Netflix in the US, and Season 1 the ninth. Just Play is its master toy partner: its first three toys launched in November 2025 at suggested prices of $24.97 (Color Beat Drumsticks), $34.97 (Music Mix-Up Boombox) and $34.97 (Lava Adventure Game), ages 3+. On November 29, Target listed eleven Danny Go! toys from about $5 to about $40. We could not read Walmart's page that day, and we never show an Amazon price.\n\nEvery Danny Go! toy we found, store by store, with the dates we checked: https://everylittleroom.com/guides/danny-go-toys?utm_source=youtube&utm_medium=video&utm_campaign=long\n\nWe have not tested these toys ourselves; facts are from the makers' and the stores' listings. Independent site for parents and relatives, not affiliated with Danny Go!, Netflix or Just Play. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Danny Go! toys for Christmas: what exists, where to buy, about $5 to $40",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-14T02:30:00Z",
+  "latest": "2026-12-24T00:00:00Z",
+  "options": {
+    "long_form": true
+  },
+  "intake": {
+    "ok": true,
+    "at": "2026-11-29T23:54:59Z",
+    "problems": [],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 236.0,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 16297419
+    },
+    "phash": [
+      "2f2f2f3800005290",
+      "6e62470000000000",
+      "6b3a0c0000001292",
+      "6f2e2b0000000201",
+      "6e6c3b2f2e361290"
+    ]
+  }
+}

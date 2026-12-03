@@ -1,0 +1,44 @@
+{
+  "id": "2026-W48-answer-age-range-youtube",
+  "network": "youtube",
+  "format": "answer",
+  "batch": "2026-W48",
+  "media": {
+    "file": "2026-W48-answer-age-range.mp4",
+    "sha256": "14da1f69c6d3b5b65279e4db2782035c6de19d37c0e7c05389fe215404451d8e",
+    "kind": "video"
+  },
+  "caption": "What age are Gabby's Dollhouse toys for? Most listings say 3 and up; the LEGO house is 4 and up, one LEGO set 6 and up. Ages are the makers' and stores' guidance, not ours. https://everylittleroom.com/guides/gabbys-dollhouse-gifts-by-age?utm_source=youtube&utm_medium=short&utm_campaign=answer Independent parents' site, not affiliated with the show. Prices are typical US store prices from our dated checks. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "What age are Gabby's Dollhouse toys for? 3, 4 and 6 and up",
+  "language": "en",
+  "tags": [],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-11-23T00:00:00Z",
+  "intake": {
+    "ok": true,
+    "at": "2026-11-17T14:37:09Z",
+    "problems": [],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 22.8,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 1908603
+    },
+    "phash": [
+      "68045c366c000000",
+      "2b37020000000000",
+      "2b37373436000090",
+      "2b37373436370090",
+      "6853533f5a002e00"
+    ]
+  }
+}
