@@ -14,8 +14,8 @@
     },
     "runway-youtube": {
       "cleared": false,
-      "sent_at": "2026-12-02T18:59:45Z",
-      "title": "youtube: 1.5 days of posts left"
+      "sent_at": "2026-12-04T01:57:35Z",
+      "title": "youtube: 0.0 days of posts left"
     }
   },
   "brake_reason": {},
@@ -30,6 +30,11 @@
     "1s9WYmn0178": {
       "first_seen": "2026-11-21T02:23:50Z",
       "item": "2026-W50-answer-doozie-toys-youtube",
+      "network": "youtube"
+    },
+    "4nxnnUyNrCs": {
+      "first_seen": "2026-12-04T01:57:00Z",
+      "item": "2026-W49-answer-first-book-youtube",
       "network": "youtube"
     },
     "5fPd-ABzyrE": {
