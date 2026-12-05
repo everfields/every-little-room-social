@@ -1,4 +1,4 @@
-# Social numbers (2026-12-05T08:05:44Z)
+# Social numbers (2026-12-05T18:13:18Z)
 
 A blank is a number the network did not give, never a zero.
 
@@ -9,4 +9,4 @@ A blank is a number the network did not give, never a zero.
 
 | Format | Posts | Median views | Best | Best ÷ floor | State |
 |---|---|---|---|---|---|
-| answer | 20 | 35.5 | 133 | 3.75 | live |
+| answer | 20 | 35.5 | 134 | 3.77 | live |
