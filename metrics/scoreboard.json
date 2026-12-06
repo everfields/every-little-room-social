@@ -7,12 +7,12 @@
         "answer": {
           "posts": 20,
           "median_views": 38.0,
-          "best_views": 139,
-          "best_vs_floor": 3.66,
+          "best_views": 138,
+          "best_vs_floor": 3.63,
           "state": "live"
         }
       }
     }
   },
-  "at": "2026-12-06T07:52:06Z"
+  "at": "2026-12-06T18:00:23Z"
 }
