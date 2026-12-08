@@ -22,7 +22,9 @@ def check(root: Path, state_dir: Path, cfg: Config, alarms: Alarms, now: datetim
     for net in live:
         r = report["runway"][net.name]
         key = f"runway-{net.name}"
-        if r["days"] < cfg.runway_alarm_days:
+        if r["quiet"]:
+            alarms.clear(key, "no slots: quiet by decision, nothing to run out of")
+        elif r["days"] < cfg.runway_alarm_days:
             alarms.raise_(key, f"{net.name}: {r['days']} days of posts left",
                           f"{r['posts']} checked posts wait for {net.name}, at {r['per_day']} a day: under "
                           f"{cfg.runway_alarm_days} days. Did the last render run? Did intake quarantine the batch? An empty "

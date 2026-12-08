@@ -253,10 +253,13 @@ def check(root: Path, cfg: Config, fetch: Callable[[str], Path], now: datetime, 
 
 
 def runway(root: Path, cfg: Config, used: set[str], now: datetime) -> dict[str, dict]:
-    """Days of checked, unposted posts per enabled network, at its full cadence."""
+    """Days of checked, unposted posts per enabled network, at its full cadence.
+
+    A network with no slots is quiet by decision: it stays enabled so the metrics reader keeps reading what it already
+    published, but it posts nothing, so it has no runway to run out of (`quiet`; Every Little Room, D-124, alarm #352)."""
     out = {}
     for net in cfg.enabled():
         n = sum(1 for it in items(root, network=net.name) if it.checked and it.id not in used and not it.stale(now))
         per_day = max(1, len(net.slots))
-        out[net.name] = {"posts": n, "per_day": per_day, "days": round(n / per_day, 1)}
+        out[net.name] = {"posts": n, "per_day": per_day, "days": round(n / per_day, 1), "quiet": not net.slots}
     return out

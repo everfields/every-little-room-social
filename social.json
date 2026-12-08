@@ -36,10 +36,7 @@
     "youtube": {
       "enabled": true,
       "route": "direct",
-      "slots": [
-        "13:07",
-        "20:37"
-      ]
+      "slots": []
     },
     "x": {
       "enabled": false,

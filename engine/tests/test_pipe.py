@@ -907,6 +907,20 @@ class TestWatch(TmpCase):
         self.assertIn("heartbeat", keys)
         self.assertEqual(rep["unrendered"], ["2026-W47"])
 
+    def test_a_network_with_no_slots_is_quiet_and_clears_its_runway_alarm(self):
+        raw = json.loads(json.dumps(BASE))
+        raw["networks"]["tiktok"]["slots"] = []
+        r = Repo(raw)
+        self.addCleanup(r.close)
+        st = GuardState(r.state / "state.json")
+        st.alarms["runway-tiktok"] = {"title": "x", "sent_at": iso(et(2026, 11, 10, 3)), "cleared": False}
+        a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c",
+                              transport=Stub(lambda q: HttpResponse(204)), now=et(2026, 11, 12, 12))
+        rep = watch.check(r.dir, r.state, r.cfg, a, et(2026, 11, 12, 12))
+        self.assertTrue(rep["runway"]["tiktok"]["quiet"])
+        self.assertNotIn("runway-tiktok", {x["key"] for x in a.sent if x["type"] != "social-clear"})
+        self.assertIn(("social-clear", "runway-tiktok"), [(x["type"], x["key"]) for x in a.sent])
+
     def test_dry_run_raises_no_runway_alarm(self):
         r = Repo(env={"SOCIAL_CRON": "dry-run"})
         self.addCleanup(r.close)
