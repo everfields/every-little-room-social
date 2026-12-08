@@ -13,7 +13,8 @@
       "title": "intake quarantined 1 post(s)"
     },
     "runway-youtube": {
-      "cleared": false,
+      "cleared": true,
+      "cleared_at": "2026-12-08T17:08:01Z",
       "sent_at": "2026-12-08T02:43:24Z",
       "title": "youtube: 0.0 days of posts left"
     }
