@@ -29,7 +29,7 @@
       "duration_s": 26.4,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 2750608
     },
@@ -40,5 +40,9 @@
       "58063b3e28005288",
       "70003f4b17002700"
     ]
+  },
+  "rejected": {
+    "at": "2026-12-10T10:26:23.863Z",
+    "why": "stale: 5-Minute Stories (n33) is about $13.97 in data/products.json (checked 2026-12-07); the post shows about $10 (social run 2612101125, D-148)"
   }
 }

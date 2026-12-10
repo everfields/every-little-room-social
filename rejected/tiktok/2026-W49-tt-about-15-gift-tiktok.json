@@ -29,7 +29,7 @@
       "duration_s": 28.7,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 2752629
     },
@@ -40,5 +40,9 @@
       "6e132d1300000202",
       "6800324331002792"
     ]
+  },
+  "rejected": {
+    "at": "2026-12-10T10:26:23.863Z",
+    "why": "stale: the Deluxe Creative Activity Set (n40) is sold only by a marketplace seller at Walmart, about $14.99, in data/products.json of 2026-12-10; the post shows it as a $15 Walmart pick (social run 2612101125, D-148)"
   }
 }

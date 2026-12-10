@@ -29,7 +29,7 @@
       "duration_s": 41.2,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 3419840
     },
@@ -40,5 +40,9 @@
       "6b494b2711000200",
       "6c006f4b1b002600"
     ]
+  },
+  "rejected": {
+    "at": "2026-12-10T10:26:23.863Z",
+    "why": "stale: the Meow-mazing Dollhouse (n1) is back to about $49.97 at Walmart in data/products.json of 2026-12-10; the post shows about $25 (social run 2612101125, D-148)"
   }
 }

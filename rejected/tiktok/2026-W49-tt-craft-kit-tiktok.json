@@ -29,7 +29,7 @@
       "duration_s": 31.8,
       "video_codec": "h264",
       "pix_fmt": "yuv420p",
-      "fps": 30.0,
+      "fps": 30,
       "audio_codec": "aac",
       "bytes": 2672073
     },
@@ -40,5 +40,9 @@
       "56460f4f00000000",
       "7000554b16002700"
     ]
+  },
+  "rejected": {
+    "at": "2026-12-10T10:26:23.863Z",
+    "why": "stale: the Deluxe Creative Activity Set (n40) and the Pop-Eeze Bracelet Set (n43) are sold only by marketplace sellers at Walmart in data/products.json of 2026-12-10, and Pop-Eeze is about $14.99, not the $7 the post shows (social run 2612101125, D-148)"
   }
 }
