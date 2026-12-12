@@ -1,0 +1,27 @@
+{
+  "id": "2026-W52-room-who-is-cakey-cat-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2026-W52",
+  "media": {
+    "file": "2026-W52-room-who-is-cakey-cat.mp4",
+    "sha256": "addd6ee70b83a25a174f888bb9d4fff2fd69d513632a85dbdc0a7d6d0a1cc642",
+    "kind": "video"
+  },
+  "caption": "Cakey Cat is half kitty, half cupcake, the easily excited cupcake in the kitchen of Gabby's Dollhouse. His catchphrase is \"Oh, sprinkles\", and on the show his sprinkles show exactly what he is feeling. This plush, from the Fairylandia line, is 8 inches head to toe.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Who is Cakey Cat? Gabby's cupcake cat, explained for parents",
+  "language": "en",
+  "tags": [
+    "who is cakey cat",
+    "cakey cat",
+    "gabby's dollhouse",
+    "cakey cat plush"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-27T14:00:00Z",
+  "latest": "2027-02-11T05:00:00Z"
+}
