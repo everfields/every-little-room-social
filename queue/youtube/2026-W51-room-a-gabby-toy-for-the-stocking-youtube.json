@@ -1,0 +1,27 @@
+{
+  "id": "2026-W51-room-a-gabby-toy-for-the-stocking-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-room-a-gabby-toy-for-the-stocking.mp4",
+    "sha256": "e1c967950404fee0cbdd5c3f4d5242918fe26f933cce35d1a85b92bc912601b2",
+    "kind": "video"
+  },
+  "caption": "A Gabby's Dollhouse stocking stuffer: the 6-inch MerCat plush. MerCat is half mermaid, half cat and the show's resident scientist, who runs her spa experiments from the bathroom. The plush needs no batteries and plays no songs. Pandy Paws and Kitty Fairy come in the same size.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "A Gabby's Dollhouse toy that fits in a stocking (no batteries)",
+  "language": "en",
+  "tags": [
+    "gabby's dollhouse stocking stuffers",
+    "mercat plush",
+    "gabby's dollhouse small gifts",
+    "mercat"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-18T14:00:00Z",
+  "latest": "2026-12-25T00:00:00Z"
+}
