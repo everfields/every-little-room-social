@@ -1,0 +1,27 @@
+{
+  "id": "2026-W51-room-what-comes-in-the-box-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-room-what-comes-in-the-box.mp4",
+    "sha256": "5745046ea50dc5190262b46113b6a762df3eef5a5dbf6255bef4ec18623bc427",
+    "kind": "video"
+  },
+  "caption": "What comes with Gabby's Meow-mazing Dollhouse: the house, one Gabby figure, seven pieces of furniture, three accessories, two delivery boxes and two sticker sheets. Walmart lists it with no batteries needed. Pandy Paws, the other cats and the add-on rooms are sold separately.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Gabby's Dollhouse: what's in the box, and what's sold separately",
+  "language": "en",
+  "tags": [
+    "gabby's dollhouse what's in the box",
+    "meow-mazing dollhouse",
+    "gabby's dollhouse what comes with it",
+    "gabby's dollhouse sold separately"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-16T14:00:00Z",
+  "latest": "2026-12-25T00:00:00Z"
+}
