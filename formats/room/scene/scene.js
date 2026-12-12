@@ -579,10 +579,12 @@
       R.labels.push({ g, path, len, dot, inner, ribbon });
     });
     // the measure: across the toy's width, or up its side
+    // only over the part of the picture the size measures (photos.json `span`): the box beside the toy isn't 8 inches
+    const SP = P.product?.size?.span ?? [0, 1];
     const M = P.measure, ml = M.text.length * 7.2 + 18;
     R.measure = S('g', { opacity: 0 }, svg);
     if (M.dim === 'h') {
-      const mx = pr.x - 13, y0 = TABLE_Y + 2, y1 = pr.y + (M.from ?? 0) * pr.h;
+      const mx = pr.x - 13, y0 = SP[1] > 0.85 ? TABLE_Y + 2 : pr.y + SP[1] * pr.h, y1 = pr.y + (M.from ?? SP[0]) * pr.h;
       R.m = { x: mx, y0, y1 };
       R.measureLine = S('path', { stroke: '#b8305f', 'stroke-width': 1.8 }, R.measure);
       R.measureCaps = S('path', { d: `M${mx - 6} ${y0} h12 M${mx - 6} ${y1} h12`, stroke: '#b8305f', 'stroke-width': 1.8 }, R.measure);
@@ -591,7 +593,7 @@
       tagShape(R.measurePill, px, py - 11, ml, 22, '#b8305f');
       S('text', { x: px + ml / 2, y: py + 4.6, 'text-anchor': 'middle', 'font-family': 'Figtree', 'font-weight': 850, 'font-size': 13, fill: '#fff' }, R.measurePill, M.text);
     } else {
-      const my = pr.y + 4, x0 = pr.x + 1, x1 = pr.x + pr.w - 1;
+      const my = pr.y + 4, x0 = pr.x + SP[0] * pr.w + 1, x1 = pr.x + SP[1] * pr.w - 1;
       R.m = { x0, x1, y: my };
       R.measureLine = S('path', { stroke: '#b8305f', 'stroke-width': 1.6 }, R.measure);
       S('path', { d: `M${x0} ${my - 6} v12 M${x1} ${my - 6} v12`, stroke: '#b8305f', 'stroke-width': 1.6 }, R.measure);
