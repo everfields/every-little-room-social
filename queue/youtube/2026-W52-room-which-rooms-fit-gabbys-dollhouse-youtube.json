@@ -23,5 +23,28 @@
   },
   "trial": false,
   "earliest": "2026-12-26T14:00:00Z",
-  "latest": "2027-02-10T05:00:00Z"
+  "latest": "2027-02-10T05:00:00Z",
+  "intake": {
+    "ok": true,
+    "at": "2026-12-12T19:57:20Z",
+    "problems": [],
+    "warnings": [],
+    "probe": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 22.2,
+      "video_codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": 30.0,
+      "audio_codec": "aac",
+      "bytes": 31183584
+    },
+    "phash": [
+      "4d0f4d17dc030f0f",
+      "05155f38330f1f1f",
+      "1f9f17073f074f0f",
+      "2e1f2f7f79510f0f",
+      "0f0703c7f1330f0f"
+    ]
+  }
 }
