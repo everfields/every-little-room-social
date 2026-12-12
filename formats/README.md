@@ -14,3 +14,5 @@ A format is a hypothesis: who it is for, the hook in the first second, the payof
 `answer` is a ready, code-only cohort format for any store or affiliate, first approved at RoomRacer (everfields/roomracer#40). It answers one question per video with the store's own numbers, using type, a to-scale plan and a stock voice. Copy it from the skill's `engine/social/templates/formats/answer/`, fill `brand.json`, and write its specs from the company's own pages. The registry of cohort formats, with what each did, is the skill's `knowledge/social-formats.md`.
 
 Code holds the layout, the type and the brand; open models add images, motion, voice and music; Claude writes the scripts. Every post carries something new: new pixels around the same content are not new content.
+
+`room` is this company's own format since 2026-12-12 (every-little-room D-167): every video is one little room of the same house, with the maker's own product photo at its true size. It renders on the PC only (`renders_on: "pc"`, no `gpu` key, so `social-render.yml` skips it). Its brief: `formats/room/brief.md`. `answer` is retired on this account (D-068, D-124); its code stays.

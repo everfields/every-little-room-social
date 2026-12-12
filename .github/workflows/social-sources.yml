@@ -1,0 +1,43 @@
+name: social-sources
+
+# Once a day: where each published room's views come from (YouTube search, the Shorts feed, outside) and the words people
+# typed. Read-only on YouTube; it lives here because the channel's credentials do. This company's own file, not the engine's.
+on:
+  schedule:
+    - cron: "37 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-state
+  cancel-in-progress: false
+
+jobs:
+  sources:
+    if: github.event_name == 'workflow_dispatch' || vars.SOCIAL_CRON == 'live'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: engine
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Load the state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone --quiet --depth 1 --branch social-state "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" state
+      - run: python tools/youtube_sources.py state
+      - name: Save
+        run: |
+          cd state
+          git add metrics
+          git diff --cached --quiet && exit 0
+          git -c user.name=social-sources -c user.email=actions@users.noreply.github.com commit --quiet -m "sources $(date -u +%FT%TZ)"
+          git push --quiet origin social-state

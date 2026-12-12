@@ -1,0 +1,180 @@
+{
+  "format": "room",
+  "version": 2,
+  "about": "Fixed for every room. A piece (post.prompts in a batch) supplies only data; nothing here changes between rooms.",
+  "series_line": "Your kid's world, explained for grown-ups in 20 seconds.",
+  "voice": {
+    "engine": "Kokoro-82M (Apache-2.0), on the CPU",
+    "voice": "af_heart",
+    "lang": "a"
+  },
+  "closing": [
+    {
+      "id": "close",
+      "beat": "d",
+      "text": "Your kid's world, one room at a time.",
+      "gap": 0.4
+    },
+    {
+      "id": "brand",
+      "beat": "d",
+      "text": "Every Little Room dot com.",
+      "gap": 0.3
+    }
+  ],
+  "end_card": {
+    "search": "everylittleroom.com",
+    "wordmark": [
+      "Every Little ",
+      "Room"
+    ]
+  },
+  "fine": "Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. Synthetic voice. As an Amazon Associate we earn from qualifying purchases.",
+  "house": {
+    "rooms": 10,
+    "cols": 2,
+    "order": "top-left first, left to right, then down; rooms 11 to 20 are the next house on the street",
+    "season": "winter"
+  },
+  "palette": {
+    "night_top": "#1c1842",
+    "night_mid": "#3b3173",
+    "night_low": "#6b5096",
+    "wall": "#F3E3C7",
+    "wall_top": "#E2CDA8",
+    "floor_line": "#D5BC92",
+    "roof": "#4A3A7E",
+    "chimney": "#5A4A86",
+    "cream": "#FFF3DF",
+    "paper": "#fbf4e6",
+    "ink": "#2B2455",
+    "glow": "#ffc964",
+    "lit": "#FFD27A",
+    "rose": "#E8637F",
+    "butter": "#F6C65B",
+    "mint": "#6CC5AE",
+    "sky": "#7FB2EC",
+    "lilac": "#A98BE0",
+    "peach": "#E8965B",
+    "wood": "#A8734F",
+    "wood2": "#C4905F"
+  },
+  "room_walls": [
+    "#8fcdb9",
+    "#f1b7c4",
+    "#a9cdf2",
+    "#f6d98a",
+    "#c3a9ee",
+    "#f7bfa0",
+    "#bfe6d7",
+    "#bce3f2",
+    "#f8b7c6",
+    "#b9a5d9"
+  ],
+  "cuts": {
+    "youtube": {
+      "label": "YouTube Shorts",
+      "open": "title",
+      "speed": 1.08,
+      "gap_scale": 0.56,
+      "lead": 0.45,
+      "tail": 1.15,
+      "pace": 1.0,
+      "safe": {
+        "top": 70,
+        "right": 0,
+        "bottom": 192
+      },
+      "caption_y": 694
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "open": "hook",
+      "speed": 1.15,
+      "gap_scale": 0.45,
+      "lead": 0.3,
+      "tail": 1.2,
+      "pace": 0.8,
+      "safe": {
+        "top": 70,
+        "right": 40,
+        "bottom": 240
+      },
+      "caption_y": 652
+    }
+  },
+  "size": {
+    "w": 540,
+    "h": 960,
+    "dpr": 2,
+    "fps": 30
+  },
+  "houses": [
+    {
+      "roof": [
+        "#5a4892",
+        "#3e3070"
+      ],
+      "wall": [
+        "#f6e8cf",
+        "#e5d1b0"
+      ]
+    },
+    {
+      "roof": [
+        "#8a4668",
+        "#5f2c49"
+      ],
+      "wall": [
+        "#e9eef6",
+        "#cdd7e8"
+      ]
+    },
+    {
+      "roof": [
+        "#35627a",
+        "#234456"
+      ],
+      "wall": [
+        "#f7e0d3",
+        "#e6c4b1"
+      ]
+    },
+    {
+      "roof": [
+        "#4f6a4c",
+        "#344a35"
+      ],
+      "wall": [
+        "#f4ead9",
+        "#e0cfae"
+      ]
+    }
+  ],
+  "length_s": [
+    17,
+    22.9
+  ],
+  "skies": [
+    [
+      "#1c1842",
+      "#3b3173",
+      "#6b5096"
+    ],
+    [
+      "#241a4e",
+      "#6b3f80",
+      "#c9748a"
+    ],
+    [
+      "#10223f",
+      "#2a4c7a",
+      "#6f93bb"
+    ],
+    [
+      "#15123a",
+      "#2c2a63",
+      "#8a5f9c"
+    ]
+  ]
+}

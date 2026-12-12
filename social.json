@@ -36,7 +36,10 @@
     "youtube": {
       "enabled": true,
       "route": "direct",
-      "slots": []
+      "slots": [
+        "10:07",
+        "14:37"
+      ]
     },
     "x": {
       "enabled": false,
@@ -58,8 +61,11 @@
     "reach_ratio": 0.5
   },
   "runway": {
-    "alarm_days": 5,
-    "target_days": 10
+    "alarm_days": 1.5,
+    "target_days": 5
   },
-  "heartbeat_alarm_hours": 36
+  "heartbeat_alarm_hours": 36,
+  "intake": {
+    "phash_distance": 6
+  }
 }
