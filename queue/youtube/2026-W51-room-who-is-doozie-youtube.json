@@ -1,0 +1,27 @@
+{
+  "id": "2026-W51-room-who-is-doozie-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2026-W51",
+  "media": {
+    "file": "2026-W51-room-who-is-doozie.mp4",
+    "sha256": "afb758f5a4a76026574f50784a8cf93b3779c9f3c35a25283be54338515dfc91",
+    "kind": "video"
+  },
+  "caption": "Doozie is Gabby's little sister, and since November 9, 2026 she has her own Netflix show, Doozie's Doghouse. Her doghouse exists as one LEGO set, with Gabby's house beside it, about as wide as a sheet of printer paper. LEGO's US date is January 1, 2027, so it misses Christmas by a week.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Who is Doozie? Gabby's little sister, explained for parents",
+  "language": "en",
+  "tags": [
+    "who is doozie",
+    "doozie's doghouse",
+    "gabby's dollhouse",
+    "doozie's doghouse toys"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2026-12-12T14:00:00Z",
+  "latest": "2026-12-31T00:00:00Z"
+}
