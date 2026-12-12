@@ -15,4 +15,4 @@ A format is a hypothesis: who it is for, the hook in the first second, the payof
 
 Code holds the layout, the type and the brand; open models add images, motion, voice and music; Claude writes the scripts. Every post carries something new: new pixels around the same content are not new content.
 
-`room` is this company's own format since 2026-12-12 (every-little-room D-167): every video is one little room of the same house, with the maker's own product photo at its true size. It renders on the PC only (`renders_on: "pc"`, no `gpu` key, so `social-render.yml` skips it). Its brief: `formats/room/brief.md`. `answer` is retired on this account (D-068, D-124); its code stays.
+`room` is this company's own format since 2026-12-12 (every-little-room D-169): every video is one little room of the same house, with the maker's own product photo at its true size. It renders on the PC only (`renders_on: "pc"`, no `gpu` key, so `social-render.yml` skips it). Its brief: `formats/room/brief.md`. `answer` is retired on this account (D-068, D-124); its code stays.

@@ -1,6 +1,6 @@
 # room: every video is one little room
 
-**Approved by Carlos on 2026-12-12** on one sample (Room 1, Doozie), every-little-room D-167: "me parece que la dirección esta ... es la buena ... identificar los productos, las novedades, las cosas nuevas y linkarlos a nuestra marca". It replaces `answer` on this account.
+**Approved by Carlos on 2026-12-12** on one sample (Room 1, Doozie), every-little-room D-169: "me parece que la dirección esta ... es la buena ... identificar los productos, las novedades, las cosas nuevas y linkarlos a nuestra marca". It replaces `answer` on this account.
 
 The same house at night, in our own art. Each video is one numbered room: a door opens, a name is said, the real toy stands on the table at its true size, one curious thing is told, the light takes the room and the house says its name and address. The house fills up: rooms already told stay lit. The device never changes; only the subject does.
 
