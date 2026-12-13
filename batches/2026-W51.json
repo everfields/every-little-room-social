@@ -498,6 +498,735 @@
         "generated": false,
         "realistic": false
       }
+    },
+    {
+      "id": "2026-W51-room-who-is-doozie",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Who is Doozie? Gabby's little sister, explained for parents",
+      "caption": "Doozie is Gabby's little sister, and since November 9, 2026 she has her own Netflix show, Doozie's Doghouse. Her doghouse exists as one LEGO set, with Gabby's house beside it, about as wide as a sheet of printer paper. LEGO's US date is January 1, 2027, so it misses Christmas by a week.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "who is doozie",
+        "doozie's doghouse",
+        "gabby's dollhouse",
+        "doozie's doghouse toys"
+      ],
+      "earliest": "2026-12-12T14:00:00Z",
+      "latest": "2027-01-01T05:00:00Z",
+      "script": "Shopping for a preschooler? Learn this name. / Doozie. / Gabby's little sister. Since November, she has her own Netflix show. / This is her doghouse, in LEGO. As wide as printer paper. / The only one we've found. And LEGO says: January first. / So for Christmas, it's a New Year's present.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 1,
+        "angle": "who",
+        "subject": "Doozie",
+        "guide": "https://everylittleroom.com/guides/doozies-doghouse-toys",
+        "titles": {
+          "youtube": {
+            "title": "Who is Doozie?",
+            "chip": "For parents"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "Shopping for a preschooler? Learn this name."
+          },
+          {
+            "id": "name",
+            "text": "Doozie."
+          },
+          {
+            "id": "who",
+            "text": "Gabby's little sister. Since November, she has her own Netflix show.",
+            "sources": [
+              "https://everylittleroom.com/guides/doozies-doghouse-toys",
+              "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "This is her doghouse, in LEGO. As wide as printer paper.",
+            "sources": [
+              "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "The only one we've found. And LEGO says: January first.",
+            "sources": [
+              "https://everylittleroom.com/guides/doozies-doghouse-toys",
+              "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So for Christmas, it's a New Year's present."
+          }
+        ],
+        "name_card": {
+          "name": "Doozie",
+          "lines": [
+            "Gabby's little sister",
+            "Her show: Doozie's Doghouse, on Netflix"
+          ]
+        },
+        "product": {
+          "name": "LEGO Gabby's Dollhouse and Doozie's Doghouse (11227)",
+          "maker": "LEGO",
+          "page": "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227",
+          "url": "https://www.lego.com/cdn/cs/set/assets/blt4c6b0ecc37e254d7/blt43d085a30853df0b-11227_Prod.png",
+          "size": {
+            "dim": "w",
+            "in": 8.5
+          },
+          "base_frac": 0.66,
+          "labels": [
+            {
+              "text": "Doozie's doghouse",
+              "at": [
+                0.24,
+                0.1
+              ],
+              "cue": [
+                "size",
+                "doghouse"
+              ]
+            },
+            {
+              "text": "Gabby's dollhouse",
+              "at": [
+                0.8,
+                0.06
+              ],
+              "cue": [
+                "size",
+                "LEGO"
+              ]
+            }
+          ]
+        },
+        "measure": {
+          "dim": "w",
+          "text": "8½ in",
+          "cue": [
+            "size",
+            "wide"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "calendar",
+          "only": {
+            "text": "the only one we found",
+            "cue": [
+              "fact",
+              "only"
+            ]
+          },
+          "from": {
+            "month": "December",
+            "year": 2026
+          },
+          "to": {
+            "month": "January",
+            "year": 2027,
+            "day": 1
+          },
+          "note": "LEGO's US date",
+          "pan_cue": [
+            "fact",
+            "LEGO"
+          ],
+          "flip_cue": [
+            "fact",
+            "January"
+          ]
+        },
+        "punch": {
+          "struck": "Merry Christmas",
+          "written": "Happy New Year!",
+          "strike_cue": [
+            "punch",
+            "Christmas"
+          ],
+          "write_cue": [
+            "punch",
+            "New"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W51-room-how-big-is-the-dollhouse",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "How big is Gabby's Dollhouse, really? Measure this before you buy",
+      "caption": "How big is Gabby's Dollhouse? The Meow-mazing Dollhouse stands over two feet tall once it is built. The 17 by 22 by 5 inches in many listings is the box it ships in, not the house.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "how big is gabby's dollhouse",
+        "gabby's dollhouse size",
+        "meow-mazing dollhouse",
+        "gabby's dollhouse dimensions"
+      ],
+      "earliest": "2026-12-14T14:00:00Z",
+      "latest": "2026-12-25T05:00:00Z",
+      "script": "Before you buy the dollhouse, find a tape measure. / How big is it? / This is the Meow-mazing. Seven rooms, and ears. / Over two feet tall. Printer paper, stacked twice, still isn't there. / The listings say seventeen by twenty-two inches. That's the box. / So measure the shelf. Not the listing.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 2,
+        "angle": "size",
+        "subject": "How big?",
+        "guide": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+        "titles": {
+          "youtube": {
+            "title": "How big is Gabby's Dollhouse, really?",
+            "chip": "For whoever owns the shelf"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "Before you buy the dollhouse, find a tape measure."
+          },
+          {
+            "id": "name",
+            "text": "How big is it?"
+          },
+          {
+            "id": "who",
+            "text": "This is the Meow-mazing. Seven rooms, and ears.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Over two feet tall. Printer paper, stacked twice, still isn't there.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "The listings say seventeen by twenty-two inches. That's the box.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So measure the shelf. Not the listing."
+          }
+        ],
+        "name_card": {
+          "name": "Meow-mazing Dollhouse",
+          "lines": [
+            "The one with printed eyes",
+            "Seven rooms, over two feet tall"
+          ]
+        },
+        "product": {
+          "name": "Gabby's Meow-mazing Dollhouse",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3",
+          "url": "https://images.salsify.com/image/upload/s--sIPBV4aJ--/c_limit,w_1600,f_auto,q_auto/jzx8zgtxkstli1dz0mwb.jpg",
+          "size": {
+            "dim": "h",
+            "in": 24
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "over 2 ft",
+          "cue": [
+            "size",
+            "two"
+          ],
+          "paper_cue": [
+            "size",
+            "Printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "What the listings say",
+          "lines": [
+            {
+              "text": "17 × 22 × 5 in",
+              "size": "big",
+              "cue": [
+                "fact",
+                "seventeen"
+              ]
+            }
+          ],
+          "stamp": {
+            "text": "that's the box",
+            "cue": [
+              "fact",
+              "box"
+            ]
+          },
+          "pan_cue": [
+            "fact",
+            "listings"
+          ]
+        },
+        "punch": {
+          "struck": "the listing",
+          "written": "the shelf",
+          "strike_cue": [
+            "punch",
+            "Not"
+          ],
+          "write_cue": [
+            "punch",
+            "shelf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W51-room-who-is-pandy-paws",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Who is Pandy Paws? Gabby's best friend, explained for parents",
+      "caption": "Pandy Paws is part panda, part cat, and Gabby's best stuffed animal friend. In Gabby's Dollhouse he is a stuffed toy who comes to life inside the dollhouse, which makes the plush unusually accurate. This one, from the Fairylandia line, is 8 inches head to toe.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "who is pandy paws",
+        "pandy paws",
+        "gabby's dollhouse",
+        "pandy paws plush"
+      ],
+      "earliest": "2026-12-15T14:00:00Z",
+      "latest": "2027-01-30T05:00:00Z",
+      "script": "There's a name your kid assumes you know. / Pandy Paws. / Part panda, part cat. Gabby's best friend. / Eight inches, head to toe. Shorter than printer paper. / On the show, he's a stuffed toy too. He only wakes up inside the dollhouse. / So this isn't the toy version. It's him.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 3,
+        "angle": "who",
+        "subject": "Pandy\nPaws",
+        "guide": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls",
+        "titles": {
+          "youtube": {
+            "title": "Who is Pandy Paws?",
+            "chip": "For parents"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "There's a name your kid assumes you know."
+          },
+          {
+            "id": "name",
+            "text": "Pandy Paws."
+          },
+          {
+            "id": "who",
+            "text": "Part panda, part cat. Gabby's best friend.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Eight inches, head to toe. Shorter than printer paper.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-official-pandy-paws-plush-toy-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-white-8"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "On the show, he's a stuffed toy too. He only wakes up inside the dollhouse.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters",
+              "https://en.wikipedia.org/wiki/Gabby%27s_Dollhouse"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So this isn't the toy version. It's him."
+          }
+        ],
+        "name_card": {
+          "name": "Pandy Paws",
+          "lines": [
+            "Part panda, part cat",
+            "Gabby's best stuffed animal friend"
+          ]
+        },
+        "product": {
+          "name": "Pandy Paws, 8-inch plush (Fairylandia)",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-official-pandy-paws-plush-toy-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-white-8",
+          "url": "https://images.salsify.com/image/upload/s--1bPszmxZ--/c_limit,w_1600,f_auto,q_auto/kjky7paqmhbewkl9p5nu.jpg",
+          "size": {
+            "dim": "h",
+            "in": 8
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "8 in",
+          "cue": [
+            "size",
+            "Eight"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Pandy Paws, on the show",
+          "lines": [
+            {
+              "text": "Outside the dollhouse: a stuffed toy",
+              "size": "small",
+              "cue": [
+                "fact",
+                "stuffed"
+              ]
+            },
+            {
+              "text": "Inside: awake",
+              "size": "big",
+              "cue": [
+                "fact",
+                "wakes"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "show"
+          ]
+        },
+        "punch": {
+          "struck": "toy version",
+          "written": "actually him",
+          "strike_cue": [
+            "punch",
+            "toy"
+          ],
+          "write_cue": [
+            "punch",
+            "him"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W51-room-what-comes-in-the-box",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Gabby's Dollhouse: what's in the box, and what's sold separately",
+      "caption": "What comes with Gabby's Meow-mazing Dollhouse: the house, one Gabby figure, seven pieces of furniture, three accessories, two delivery boxes and two sticker sheets. Walmart lists it with no batteries needed. Pandy Paws, the other cats and the add-on rooms are sold separately.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "gabby's dollhouse what's in the box",
+        "meow-mazing dollhouse",
+        "gabby's dollhouse what comes with it",
+        "gabby's dollhouse sold separately"
+      ],
+      "earliest": "2026-12-16T14:00:00Z",
+      "latest": "2026-12-25T05:00:00Z",
+      "script": "The big one is under the tree. Will it be enough? / Let's open it. / One house, one Gabby, seven pieces of furniture. / Over two feet tall. Seven rooms, one resident. / Batteries: none needed. Pandy Paws: sold separately. The other cats: same. / That's Christmas. And the next three birthdays.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 4,
+        "angle": "box",
+        "subject": "In the\nbox",
+        "guide": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+        "titles": {
+          "youtube": {
+            "title": "Gabby's Dollhouse: what's in the box?",
+            "chip": "And what isn't"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The big one is under the tree. Will it be enough?"
+          },
+          {
+            "id": "name",
+            "text": "Let's open it."
+          },
+          {
+            "id": "who",
+            "text": "One house, one Gabby, seven pieces of furniture.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Over two feet tall. Seven rooms, one resident.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3",
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Batteries: none needed. Pandy Paws: sold separately. The other cats: same.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "That's Christmas. And the next three birthdays."
+          }
+        ],
+        "name_card": {
+          "name": "Meow-mazing Dollhouse",
+          "lines": [
+            "1 house, 1 Gabby, 7 pieces of furniture",
+            "plus 3 accessories and 2 delivery boxes"
+          ]
+        },
+        "product": {
+          "name": "Gabby's Meow-mazing Dollhouse, every piece",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3",
+          "url": "https://images.salsify.com/image/upload/s--rqzI-q_o--/c_limit,w_1600,f_auto,q_auto/egehbmbiqziej7bbauie.jpg",
+          "size": {
+            "dim": "h",
+            "in": 24,
+            "span": [
+              0.235,
+              0.93
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "over 2 ft",
+          "from": 0.235,
+          "cue": [
+            "size",
+            "two"
+          ]
+        },
+        "fact": {
+          "kind": "checklist",
+          "title": "In the box?",
+          "items": [
+            {
+              "text": "Gabby and her furniture",
+              "ok": true,
+              "cue": [
+                "fact",
+                "Batteries"
+              ]
+            },
+            {
+              "text": "No batteries to buy",
+              "ok": true,
+              "cue": [
+                "fact",
+                "none"
+              ]
+            },
+            {
+              "text": "Pandy Paws",
+              "ok": false,
+              "cue": [
+                "fact",
+                "Pandy"
+              ]
+            },
+            {
+              "text": "The other cats",
+              "ok": false,
+              "cue": [
+                "fact",
+                "cats"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "Batteries"
+          ]
+        },
+        "punch": {
+          "written": "see you in June",
+          "write_cue": [
+            "punch",
+            "birthdays"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W51-room-a-gabby-toy-for-the-stocking",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "A Gabby's Dollhouse toy that fits in a stocking (no batteries)",
+      "caption": "A Gabby's Dollhouse stocking stuffer: the 6-inch MerCat plush. MerCat is half mermaid, half cat and the show's resident scientist, who runs her spa experiments from the bathroom. The plush needs no batteries and plays no songs. Pandy Paws and Kitty Fairy come in the same size.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "gabby's dollhouse stocking stuffers",
+        "mercat plush",
+        "gabby's dollhouse small gifts",
+        "mercat"
+      ],
+      "earliest": "2026-12-18T14:00:00Z",
+      "latest": "2026-12-25T05:00:00Z",
+      "script": "Still one gap in the stocking? / MerCat. / Mermaid, cat, and the show's resident scientist. She works from the bathroom. / Six inches, head to toe. Stocking-sized. / No batteries. No songs. Nothing to put together. / On December twenty-fifth, that's a feature.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 5,
+        "angle": "size",
+        "subject": "MerCat",
+        "guide": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls",
+        "titles": {
+          "youtube": {
+            "title": "A Gabby toy that fits in a stocking",
+            "chip": "No batteries"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "Still one gap in the stocking?"
+          },
+          {
+            "id": "name",
+            "text": "MerCat."
+          },
+          {
+            "id": "who",
+            "text": "Mermaid, cat, and the show's resident scientist. She works from the bathroom.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Six inches, head to toe. Stocking-sized.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-mer-cat-plush-toy-mermaid-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-blue-6",
+              "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "No batteries. No songs. Nothing to put together.",
+            "sources": [
+              "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls",
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-mer-cat-plush-toy-mermaid-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-blue-6"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "On December twenty-fifth, that's a feature."
+          }
+        ],
+        "name_card": {
+          "name": "MerCat",
+          "lines": [
+            "The show's resident scientist",
+            "Usually found in the bathroom"
+          ]
+        },
+        "product": {
+          "name": "MerCat, 6-inch plush (Fairylandia)",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-mer-cat-plush-toy-mermaid-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-blue-6",
+          "url": "https://images.salsify.com/image/upload/s--lHCOHOY4--/c_limit,w_1600,f_auto,q_auto/cclskwzz5b8ees4jjps8.jpg",
+          "size": {
+            "dim": "h",
+            "in": 6
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "6 in",
+          "cue": [
+            "size",
+            "Six"
+          ]
+        },
+        "fact": {
+          "kind": "checklist",
+          "title": "Christmas morning",
+          "items": [
+            {
+              "text": "Batteries",
+              "ok": false,
+              "cue": [
+                "fact",
+                "batteries"
+              ]
+            },
+            {
+              "text": "Songs",
+              "ok": false,
+              "cue": [
+                "fact",
+                "songs"
+              ]
+            },
+            {
+              "text": "Assembly",
+              "ok": false,
+              "cue": [
+                "fact",
+                "put"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "batteries"
+          ]
+        },
+        "punch": {
+          "written": "peace and quiet",
+          "write_cue": [
+            "punch",
+            "feature"
+          ]
+        }
+      }
     }
   ]
 }

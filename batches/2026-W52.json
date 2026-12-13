@@ -1,0 +1,693 @@
+{
+  "week": "2026-W52",
+  "posts": [
+    {
+      "id": "2026-W52-room-who-are-all-these-cats",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Who are all the cats in Gabby's Dollhouse? The figure packs, explained for parents",
+      "caption": "Who are the cats in Gabby's Dollhouse figure packs? Pandy Paws is part panda, Cakey Cat half cupcake, Kitty Fairy a tiny cat with wings. Of the six figure packs we compared, four name Pandy Paws, so check the names on the box against what is already at home.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-figures?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/gabbys-dollhouse-figures?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "gabby's dollhouse cats names",
+        "gabby's dollhouse figures",
+        "gabby's dollhouse characters",
+        "cat-venture crew"
+      ],
+      "earliest": "2026-12-21T14:00:00Z",
+      "latest": "2027-02-05T05:00:00Z",
+      "script": "The list says 'Gabby figures'. Which ones? / Who are all these cats? / Gabby's friends: a panda cat, a cupcake cat, a fairy cat. / Gabby: three and a half inches. A third of printer paper. / Of six packs we compared, four name Pandy Paws. / So check the names against the toy box.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 6,
+        "angle": "who",
+        "subject": "All these\ncats",
+        "guide": "https://everylittleroom.com/guides/gabbys-dollhouse-figures",
+        "titles": {
+          "youtube": {
+            "title": "Who are all the cats in Gabby's Dollhouse?",
+            "chip": "Before you buy a pack"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The list says 'Gabby figures'. Which ones?"
+          },
+          {
+            "id": "name",
+            "text": "Who are all these cats?"
+          },
+          {
+            "id": "who",
+            "text": "Gabby's friends: a panda cat, a cupcake cat, a fairy cat.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Gabby: three and a half inches. A third of printer paper.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-the-movie-cat-venture-crew-pack-11-piece-toy-figure-set-with-accessories-kids-toys-for-girls-and-boys-ages-3-and-up",
+              "https://everylittleroom.com/guides/gabbys-dollhouse-figures"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Of six packs we compared, four name Pandy Paws.",
+            "sources": [
+              "https://everylittleroom.com/guides/gabbys-dollhouse-figures"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So check the names against the toy box."
+          }
+        ],
+        "name_card": {
+          "name": "Gabby's cats",
+          "lines": [
+            "Pandy Paws, Cakey Cat, Kitty Fairy",
+            "MerCat and Chumsley, in one movie pack"
+          ]
+        },
+        "product": {
+          "name": "Cat-venture Crew figure pack (the movie)",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-the-movie-cat-venture-crew-pack-11-piece-toy-figure-set-with-accessories-kids-toys-for-girls-and-boys-ages-3-and-up",
+          "url": "https://images.salsify.com/image/upload/s--pRCm2yrP--/c_limit,w_1600,f_auto,q_auto/avvjfeitm2ovbakfgnea.jpg",
+          "size": {
+            "dim": "h",
+            "in": 3.5,
+            "span": [
+              0.03,
+              0.59
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "3½ in",
+          "cue": [
+            "size",
+            "three"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Six packs we compared",
+          "lines": [
+            {
+              "text": "Pandy Paws: in four",
+              "size": "big",
+              "cue": [
+                "fact",
+                "Pandy"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "packs"
+          ]
+        },
+        "punch": {
+          "struck": "Gabby figures",
+          "written": "which ones?",
+          "strike_cue": [
+            "punch",
+            "check"
+          ],
+          "write_cue": [
+            "punch",
+            "box"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W52-room-how-big-is-the-lego-gabby-house",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "LEGO Gabby's Dollhouse 10788: how big it is, and who builds it",
+      "caption": "The LEGO Gabby's Dollhouse, set 10788, is a brick-built house of 498 pieces for ages 4 and up, over 13.5 inches tall by a Walmart seller's listing. It is a different toy from the plastic dollhouse and shares none of its rooms. At 4, plan on an adult building alongside.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "lego gabby's dollhouse",
+        "lego 10788",
+        "lego gabby's dollhouse size",
+        "lego gabby's dollhouse pieces"
+      ],
+      "earliest": "2026-12-22T14:00:00Z",
+      "latest": "2026-12-25T05:00:00Z",
+      "script": "The LEGO Gabby house is wrapped. Clear a table. / The LEGO house. / Gabby's Dollhouse in bricks. Not the plastic one. / Over thirteen inches tall. A bit taller than printer paper. / Three of the LEGO Gabby sets: a hundred-odd pieces. This one: nearly five hundred. / At four, that's a job for two.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 7,
+        "angle": "size",
+        "subject": "The LEGO\nhouse",
+        "guide": "https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets",
+        "titles": {
+          "youtube": {
+            "title": "How big is the LEGO Gabby's Dollhouse?",
+            "chip": "Before Christmas morning"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The LEGO Gabby house is wrapped. Clear a table."
+          },
+          {
+            "id": "name",
+            "text": "The LEGO house."
+          },
+          {
+            "id": "who",
+            "text": "Gabby's Dollhouse in bricks. Not the plastic one.",
+            "sources": [
+              "https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Over thirteen inches tall. A bit taller than printer paper.",
+            "sources": [
+              "https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Three of the LEGO Gabby sets: a hundred-odd pieces. This one: nearly five hundred.",
+            "sources": [
+              "https://everylittleroom.com/guides/lego-gabbys-dollhouse-sets"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "At four, that's a job for two."
+          }
+        ],
+        "name_card": {
+          "name": "LEGO Gabby's Dollhouse",
+          "lines": [
+            "Set 10788, 498 pieces",
+            "Ages 4 and up, by the box"
+          ]
+        },
+        "product": {
+          "name": "LEGO Gabby's Dollhouse (10788)",
+          "maker": "LEGO",
+          "page": "https://www.lego.com/en-us/product/gabbys-dollhouse-10788",
+          "url": "https://www.lego.com/cdn/cs/set/assets/bltd72eccb2d4ece270/10788.png",
+          "size": {
+            "dim": "h",
+            "in": 13.5
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "over 13½ in",
+          "cue": [
+            "size",
+            "thirteen"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Pieces, by LEGO's US shop",
+          "lines": [
+            {
+              "text": "Three sets: 103 to 137",
+              "size": "small",
+              "cue": [
+                "fact",
+                "Three"
+              ]
+            },
+            {
+              "text": "This one: 498",
+              "size": "big",
+              "cue": [
+                "fact",
+                "nearly"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "pieces"
+          ]
+        },
+        "punch": {
+          "struck": "one builder",
+          "written": "two builders",
+          "strike_cue": [
+            "punch",
+            "four"
+          ],
+          "write_cue": [
+            "punch",
+            "two"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W52-room-which-meow-mazing-is-it",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Does Gabby's Dollhouse need batteries? Check the eyes first",
+      "caption": "Does Gabby's Dollhouse need batteries? Two houses are called Meow-mazing. The one with printed eyes needs none, by Walmart's listing. The Meow-mazing Interactive, with screen eyes, takes 3 AA batteries, not included. The older Purrfect and Celebration houses take 3 AAA, not included.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "does gabby's dollhouse need batteries",
+        "gabby's dollhouse batteries",
+        "meow-mazing dollhouse",
+        "meow-mazing interactive dollhouse"
+      ],
+      "earliest": "2026-12-24T14:00:00Z",
+      "latest": "2026-12-25T05:00:00Z",
+      "script": "The dollhouse is wrapped. Check one thing first. / Which one is it? / Two houses are called Meow-mazing. The eyes tell them apart. / Both over two feet. Taller than two sheets of printer paper. / Printed eyes: no batteries. Screen eyes: three double-A. / Not at seven tomorrow. Tonight.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 8,
+        "angle": "box",
+        "subject": "Which\none?",
+        "guide": "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+        "titles": {
+          "youtube": {
+            "title": "Does Gabby's Dollhouse need batteries?",
+            "chip": "Before morning"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The dollhouse is wrapped. Check one thing first."
+          },
+          {
+            "id": "name",
+            "text": "Which one is it?"
+          },
+          {
+            "id": "who",
+            "text": "Two houses are called Meow-mazing. The eyes tell them apart.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Both over two feet. Taller than two sheets of printer paper.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy",
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Printed eyes: no batteries. Screen eyes: three double-A.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-to-buy"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "Not at seven tomorrow. Tonight."
+          }
+        ],
+        "name_card": {
+          "name": "Meow-mazing Dollhouse",
+          "lines": [
+            "Printed eyes: no batteries",
+            "Screen eyes (Interactive): 3 AA"
+          ]
+        },
+        "product": {
+          "name": "Gabby's Meow-mazing Dollhouse, every piece",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/dreamworks-gabby-s-dollhouse-gabby-s-meow-mazing-dollhouse-over-2-feet-tall-with-15-pieces-featuring-lenticular-eyes-toy-figures-and-pretend-play-toys-for-kids-ages-3",
+          "url": "https://images.salsify.com/image/upload/s--rqzI-q_o--/c_limit,w_1600,f_auto,q_auto/egehbmbiqziej7bbauie.jpg",
+          "size": {
+            "dim": "h",
+            "in": 24,
+            "span": [
+              0.235,
+              0.93
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "over 2 ft",
+          "from": 0.235,
+          "cue": [
+            "size",
+            "feet"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "checklist",
+          "title": "Batteries to buy?",
+          "items": [
+            {
+              "text": "Printed eyes: none",
+              "ok": true,
+              "cue": [
+                "fact",
+                "Printed"
+              ]
+            },
+            {
+              "text": "Screen eyes: 3 AA, not included",
+              "ok": false,
+              "cue": [
+                "fact",
+                "Screen"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "batteries"
+          ]
+        },
+        "punch": {
+          "struck": "7 a.m.",
+          "written": "tonight",
+          "strike_cue": [
+            "punch",
+            "seven"
+          ],
+          "write_cue": [
+            "punch",
+            "Tonight"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W52-room-which-rooms-fit-gabbys-dollhouse",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Which Gabby's Dollhouse rooms fit? Tell the relatives which house you have",
+      "caption": "Which Gabby's Dollhouse rooms fit which dollhouse? Spin Master says Kitty Fairy's Flutter-riffic Playset attaches to any of Gabby's dollhouses, and that balconies and portal rooms hook onto a window. The original Deluxe Rooms slide into the Purrfect but only sit inside the Meow-mazing Interactive, so tell whoever is buying which house you have.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/which-gabbys-dollhouse-rooms-fit?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/which-gabbys-dollhouse-rooms-fit?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "which gabby's dollhouse rooms fit",
+        "gabby's dollhouse rooms",
+        "gabby's dollhouse add on rooms",
+        "kitty fairy flutter-riffic playset"
+      ],
+      "earliest": "2026-12-26T14:00:00Z",
+      "latest": "2027-02-10T05:00:00Z",
+      "script": "The relatives are asking what's next. / Which rooms fit? / Kitty Fairy's playset. The maker says it attaches to any Gabby house. / Eight inches tall. Shorter than printer paper. / Older Deluxe Rooms don't clip onto the Interactive house. They sit inside. / So send the house's name with the list.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 9,
+        "angle": "next",
+        "subject": "Which rooms\nfit?",
+        "guide": "https://everylittleroom.com/guides/which-gabbys-dollhouse-rooms-fit",
+        "titles": {
+          "youtube": {
+            "title": "Which Gabby's Dollhouse rooms fit which house?",
+            "chip": "After Christmas"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The relatives are asking what's next."
+          },
+          {
+            "id": "name",
+            "text": "Which rooms fit?"
+          },
+          {
+            "id": "who",
+            "text": "Kitty Fairy's playset. The maker says it attaches to any Gabby house.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-kitty-fairy-s-flutter-riffic-playset-with-12-pieces-and-exclusive-flutter-riffic-ring-kids-toys-for-girls-and-boys-ages-3-and-up",
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-rooms-fit"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Eight inches tall. Shorter than printer paper.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-kitty-fairy-s-flutter-riffic-playset-with-12-pieces-and-exclusive-flutter-riffic-ring-kids-toys-for-girls-and-boys-ages-3-and-up"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Older Deluxe Rooms don't clip onto the Interactive house. They sit inside.",
+            "sources": [
+              "https://everylittleroom.com/guides/which-gabbys-dollhouse-rooms-fit"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So send the house's name with the list."
+          }
+        ],
+        "name_card": {
+          "name": "Kitty Fairy's playset",
+          "lines": [
+            "Fairylandia, 12 pieces",
+            "Attaches to any of Gabby's dollhouses"
+          ]
+        },
+        "product": {
+          "name": "Kitty Fairy's Flutter-riffic Playset (Fairylandia)",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-kitty-fairy-s-flutter-riffic-playset-with-12-pieces-and-exclusive-flutter-riffic-ring-kids-toys-for-girls-and-boys-ages-3-and-up",
+          "url": "https://images.salsify.com/image/upload/s--443dIcYz--/c_limit,w_1600,f_auto,q_auto/qd5tvywlmlfrlxqrlg1v.jpg",
+          "size": {
+            "dim": "h",
+            "in": 8,
+            "span": [
+              0.16,
+              0.98
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "8 in",
+          "cue": [
+            "size",
+            "Eight"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Deluxe Rooms, Interactive house",
+          "lines": [
+            {
+              "text": "Clip on: no",
+              "size": "big",
+              "cue": [
+                "fact",
+                "clip"
+              ]
+            },
+            {
+              "text": "Sit inside: yes",
+              "size": "small",
+              "cue": [
+                "fact",
+                "inside"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "Deluxe"
+          ]
+        },
+        "punch": {
+          "struck": "any room",
+          "written": "a room for our house",
+          "strike_cue": [
+            "punch",
+            "name"
+          ],
+          "write_cue": [
+            "punch",
+            "list"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W52-room-who-is-cakey-cat",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Who is Cakey Cat? Gabby's cupcake cat, explained for parents",
+      "caption": "Cakey Cat is half kitty, half cupcake, the easily excited cupcake in the kitchen of Gabby's Dollhouse. His catchphrase is \"Oh, sprinkles\", and on the show his sprinkles show exactly what he is feeling. This plush, from the Fairylandia line, is 8 inches head to toe.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "who is cakey cat",
+        "cakey cat",
+        "gabby's dollhouse",
+        "cakey cat plush"
+      ],
+      "earliest": "2026-12-27T14:00:00Z",
+      "latest": "2027-02-11T05:00:00Z",
+      "script": "If someone at home keeps saying 'oh, sprinkles', here's why. / Cakey Cat. / Half kitty, half cupcake. He's the cupcake in the kitchen. / Eight inches, head to toe. Shorter than printer paper. / On the show, his sprinkles say exactly what he's feeling. / Easier to read than most guests this week.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 10,
+        "angle": "who",
+        "subject": "Cakey\nCat",
+        "guide": "https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls",
+        "titles": {
+          "youtube": {
+            "title": "Who is Cakey Cat?",
+            "chip": "For parents"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "If someone at home keeps saying 'oh, sprinkles', here's why."
+          },
+          {
+            "id": "name",
+            "text": "Cakey Cat."
+          },
+          {
+            "id": "who",
+            "text": "Half kitty, half cupcake. He's the cupcake in the kitchen.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Eight inches, head to toe. Shorter than printer paper.",
+            "sources": [
+              "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-official-cakey-cat-plush-toy-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-white-8"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "On the show, his sprinkles say exactly what he's feeling.",
+            "sources": [
+              "https://www.gabbysdollhouse.com/characters"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "Easier to read than most guests this week."
+          }
+        ],
+        "name_card": {
+          "name": "Cakey Cat",
+          "lines": [
+            "Half kitty, half cupcake",
+            "His catchphrase: “Oh, sprinkles”"
+          ]
+        },
+        "product": {
+          "name": "Cakey Cat, 8-inch plush (Fairylandia)",
+          "maker": "Spin Master",
+          "page": "https://www.spinmaster.com/en-US/brands/gabbys-dollhouse/gabby-s-dollhouse-fairylandia-official-cakey-cat-plush-toy-cat-stuffed-animal-squishy-toys-for-ages-3-and-up-white-8",
+          "url": "https://images.salsify.com/image/upload/s--iwCtSg0Z--/c_limit,w_1600,f_auto,q_auto/aof79ufbjlrn2lkrloor.jpg",
+          "size": {
+            "dim": "h",
+            "in": 8
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "8 in",
+          "cue": [
+            "size",
+            "Eight"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Cakey Cat, on the show",
+          "lines": [
+            {
+              "text": "His sprinkles",
+              "size": "small",
+              "cue": [
+                "fact",
+                "sprinkles"
+              ]
+            },
+            {
+              "text": "= his mood",
+              "size": "big",
+              "cue": [
+                "fact",
+                "feeling"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "show"
+          ]
+        },
+        "punch": {
+          "written": "easier to read",
+          "write_cue": [
+            "punch",
+            "read"
+          ]
+        }
+      }
+    }
+  ]
+}
