@@ -1,0 +1,737 @@
+{
+  "week": "2026-W53",
+  "posts": [
+    {
+      "id": "2026-W53-room-paw-patrol-dino-hq-or-the-tower",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "PAW Patrol Dino Mobile HQ: how big it is, and is it part of the tower?",
+      "caption": "The PAW Patrol Dino Mobile Headquarters from The Dino Movie turns into a 22-inch-tall HQ playset, by Spin Master, with a Chase figure, his vehicle and a tow truck, batteries in the box. The Spin Master pages we read did not say it connects to a PAW Patrol Lookout Tower, so count it as a second playset, not a tower add-on.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/paw-patrol-dino-movie-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "paw patrol dino mobile hq",
+        "paw patrol dino movie toys",
+        "paw patrol lookout tower",
+        "dino mobile headquarters"
+      ],
+      "earliest": "2026-12-28T14:00:00Z",
+      "latest": "2027-02-12T05:00:00Z",
+      "script": "A PAW Patrol tower is already at home. / Dino Mobile HQ. / The base from PAW Patrol's dinosaur movie. / Twenty-two inches tall, opened up. Two sheets of printer paper, end to end. / The pages we read don't say it connects to a tower. / Not a part for the tower. A second playset.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 11,
+        "angle": "next",
+        "subject": "Dino\nMobile HQ",
+        "guide": "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys",
+        "titles": {
+          "youtube": {
+            "title": "Does the PAW Patrol Dino Mobile HQ go with the tower?",
+            "chip": "Already have the tower"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "A PAW Patrol tower is already at home."
+          },
+          {
+            "id": "name",
+            "text": "Dino Mobile HQ."
+          },
+          {
+            "id": "who",
+            "text": "The base from PAW Patrol's dinosaur movie.",
+            "sources": [
+              "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-dino-mobile-headquarters-2-in-playset-6076048",
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Twenty-two inches tall, opened up. Two sheets of printer paper, end to end.",
+            "sources": [
+              "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-dino-mobile-headquarters-2-in-playset-6076048",
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "The pages we read don't say it connects to a tower.",
+            "sources": [
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "Not a part for the tower. A second playset."
+          }
+        ],
+        "name_card": {
+          "name": "Dino Mobile HQ",
+          "lines": [
+            "PAW Patrol: The Dino Movie",
+            "Chase, his vehicle, a tow truck"
+          ]
+        },
+        "product": {
+          "name": "PAW Patrol Dino Mobile Headquarters (The Dino Movie)",
+          "maker": "Spin Master",
+          "page": "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-dino-mobile-headquarters-2-in-playset-6076048",
+          "url": "https://shop.spinmaster.com/cdn/shop/files/681147115903_20157108_Dino_Movie_Dino_Mobile_Headquarters_GML_Product_7.png?v=1783027349",
+          "size": {
+            "dim": "h",
+            "in": 22,
+            "span": [
+              0.05,
+              0.86
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "22 in",
+          "cue": [
+            "size",
+            "tall"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Dino HQ and the tower",
+          "lines": [
+            {
+              "text": "Spin Master's pages, as we read them",
+              "size": "small",
+              "cue": [
+                "fact",
+                "pages"
+              ]
+            },
+            {
+              "text": "Tower connection: not said",
+              "size": "big",
+              "cue": [
+                "fact",
+                "connects"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "tower"
+          ]
+        },
+        "punch": {
+          "struck": "a tower part",
+          "written": "a second playset",
+          "strike_cue": [
+            "punch",
+            "part"
+          ],
+          "write_cue": [
+            "punch",
+            "second"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W53-room-who-is-wildstar",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Who is Wildstar? Sophia's unicorn from Unicorn Academy, explained for parents",
+      "caption": "Wildstar is Sophia's unicorn in Unicorn Academy, the Netflix series, and Spin Master calls her Sophia's rainbow light-creating unicorn. In the Sophia & Wildstar figure set she stands 5 inches tall. In Target's blind pack of collectible unicorns she is one of five you can't see before opening, so to be sure of Wildstar, buy a set with her name on the box.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/unicorn-academy-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/unicorn-academy-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "who is wildstar",
+        "unicorn academy wildstar",
+        "unicorn academy toys",
+        "sophia and wildstar"
+      ],
+      "earliest": "2026-12-29T14:00:00Z",
+      "latest": "2027-02-13T05:00:00Z",
+      "script": "The list says 'a Unicorn Academy unicorn'. / Wildstar. / Sophia's unicorn, in Netflix's Unicorn Academy. She makes rainbow light. / Here she's five inches tall. Half a sheet of printer paper. / In Target's blind pack, she's one of five. You can't see which. / So buy the box with her name on it.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 12,
+        "angle": "who",
+        "subject": "Wildstar",
+        "guide": "https://everylittleroom.com/guides/unicorn-academy-toys",
+        "titles": {
+          "youtube": {
+            "title": "Who is Wildstar?",
+            "chip": "For parents"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The list says 'a Unicorn Academy unicorn'."
+          },
+          {
+            "id": "name",
+            "text": "Wildstar."
+          },
+          {
+            "id": "who",
+            "text": "Sophia's unicorn, in Netflix's Unicorn Academy. She makes rainbow light.",
+            "sources": [
+              "https://shop.spinmaster.com/products/unicorn-academy-sophia-wildstar-figure-set-6066838",
+              "https://everylittleroom.com/guides/unicorn-academy-toys"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "Here she's five inches tall. Half a sheet of printer paper.",
+            "sources": [
+              "https://shop.spinmaster.com/products/unicorn-academy-sophia-wildstar-figure-set-6066838"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "In Target's blind pack, she's one of five. You can't see which.",
+            "sources": [
+              "https://everylittleroom.com/guides/unicorn-academy-toys"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So buy the box with her name on it."
+          }
+        ],
+        "name_card": {
+          "name": "Wildstar",
+          "lines": [
+            "Sophia's unicorn",
+            "Unicorn Academy, on Netflix"
+          ]
+        },
+        "product": {
+          "name": "Unicorn Academy Sophia & Wildstar figure set",
+          "maker": "Spin Master",
+          "page": "https://shop.spinmaster.com/products/unicorn-academy-sophia-wildstar-figure-set-6066838",
+          "url": "https://shop.spinmaster.com/cdn/shop/files/hgv3t1bpg7961omu14f5.jpg?v=1754075436",
+          "size": {
+            "dim": "h",
+            "in": 5,
+            "span": [
+              0.28,
+              0.93
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "5 in",
+          "cue": [
+            "size",
+            "five"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Target's blind unicorn pack",
+          "lines": [
+            {
+              "text": "1 of 5 inside",
+              "size": "big",
+              "cue": [
+                "fact",
+                "five"
+              ]
+            },
+            {
+              "text": "Which one: you can't see",
+              "size": "small",
+              "cue": [
+                "fact",
+                "see"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "blind"
+          ]
+        },
+        "punch": {
+          "struck": "a blind pack",
+          "written": "Sophia & Wildstar",
+          "strike_cue": [
+            "punch",
+            "buy"
+          ],
+          "write_cue": [
+            "punch",
+            "name"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W53-room-paw-patrol-set-with-no-batteries",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "PAW Patrol Lift & Race Dino Playset: how big, and does it need batteries?",
+      "caption": "The PAW Patrol Lift & Race Dino Playset from The Dino Movie has a 10-inch-tall Brachiosaurus whose neck lifts Marshall's Pup Squad Racer to the top ramp, by Spin Master, with a Rhubarb figure in the box. Of the four Dino Movie sets we compared, it is the only one that needs no batteries.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/paw-patrol-dino-movie-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "paw patrol lift and race",
+        "paw patrol dino movie toys",
+        "paw patrol toys no batteries",
+        "paw patrol brachiosaurus"
+      ],
+      "earliest": "2026-12-30T14:00:00Z",
+      "latest": "2027-02-14T05:00:00Z",
+      "script": "The Christmas batteries already ran out. / Lift & Race. / A PAW Patrol Dino Movie playset. Marshall and Rhubarb in the box. / The dinosaur: ten inches tall. Just under printer paper. / Of four Dino Movie sets we compared, the only one with no batteries. / The dinosaur's neck is the motor.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 13,
+        "angle": "size",
+        "subject": "Lift\n& Race",
+        "guide": "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys",
+        "titles": {
+          "youtube": {
+            "title": "The PAW Patrol Dino Movie set with no batteries",
+            "chip": "After Christmas"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "The Christmas batteries already ran out."
+          },
+          {
+            "id": "name",
+            "text": "Lift & Race."
+          },
+          {
+            "id": "who",
+            "text": "A PAW Patrol Dino Movie playset. Marshall and Rhubarb in the box.",
+            "sources": [
+              "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-lift-race-dino-playset-6075984",
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "The dinosaur: ten inches tall. Just under printer paper.",
+            "sources": [
+              "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-lift-race-dino-playset-6075984",
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "Of four Dino Movie sets we compared, the only one with no batteries.",
+            "sources": [
+              "https://everylittleroom.com/guides/paw-patrol-dino-movie-toys"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "The dinosaur's neck is the motor."
+          }
+        ],
+        "name_card": {
+          "name": "Lift & Race",
+          "lines": [
+            "PAW Patrol: The Dino Movie",
+            "Marshall's racer and Rhubarb"
+          ]
+        },
+        "product": {
+          "name": "PAW Patrol Lift & Race Dino Playset (The Dino Movie)",
+          "maker": "Spin Master",
+          "page": "https://shop.spinmaster.com/products/paw-patrol-the-dino-movie-lift-race-dino-playset-6075984",
+          "url": "https://shop.spinmaster.com/cdn/shop/files/tp6vi8fqxulyjvsd3y58.jpg?v=1781805663",
+          "size": {
+            "dim": "h",
+            "in": 10,
+            "span": [
+              0.27,
+              0.85
+            ]
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "10 in",
+          "cue": [
+            "size",
+            "ten"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Batteries, by Spin Master",
+          "lines": [
+            {
+              "text": "Three others: AA or AAA",
+              "size": "small",
+              "cue": [
+                "fact",
+                "compared"
+              ]
+            },
+            {
+              "text": "Lift & Race: none",
+              "size": "big",
+              "cue": [
+                "fact",
+                "only"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "batteries"
+          ]
+        },
+        "punch": {
+          "struck": "batteries",
+          "written": "the neck",
+          "strike_cue": [
+            "punch",
+            "neck"
+          ],
+          "write_cue": [
+            "punch",
+            "motor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W53-room-lego-doozies-doghouse-is-out",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "LEGO Doozie's Doghouse 11227 is out: how big it is, for parents",
+      "caption": "LEGO Gabby's Dollhouse and Doozie's Doghouse, set 11227, had LEGO's US date of January 1, 2027: two small brick-built houses side by side, Doozie's doghouse and Gabby's house, about as wide as a sheet of printer paper. It has 133 pieces for ages 4 and up, about a quarter of the 498-piece LEGO Gabby's Dollhouse 10788.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "lego doozie's doghouse",
+        "lego 11227",
+        "doozie's doghouse toys",
+        "lego gabby's dollhouse"
+      ],
+      "earliest": "2027-01-01T14:00:00Z",
+      "latest": "2027-02-16T05:00:00Z",
+      "script": "Gift money to spend? This one just came out. / Doozie's doghouse. / Gabby's little sister's house, in LEGO. Gabby's house comes with it. / The pair: as wide as printer paper. / A hundred thirty-three pieces. About a quarter of the big LEGO Gabby house. / So it's the small one. Check the set number.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 14,
+        "angle": "news",
+        "subject": "Doozie's\ndoghouse",
+        "guide": "https://everylittleroom.com/guides/doozies-doghouse-toys",
+        "hold": {
+          "n": 72,
+          "from": "2027-01-01"
+        },
+        "titles": {
+          "youtube": {
+            "title": "Doozie's Doghouse in LEGO is out",
+            "chip": "New this week"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "Gift money to spend? This one just came out."
+          },
+          {
+            "id": "name",
+            "text": "Doozie's doghouse."
+          },
+          {
+            "id": "who",
+            "text": "Gabby's little sister's house, in LEGO. Gabby's house comes with it.",
+            "sources": [
+              "https://everylittleroom.com/guides/doozies-doghouse-toys",
+              "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "The pair: as wide as printer paper.",
+            "sources": [
+              "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "A hundred thirty-three pieces. About a quarter of the big LEGO Gabby house.",
+            "sources": [
+              "https://everylittleroom.com/guides/doozies-doghouse-toys"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So it's the small one. Check the set number."
+          }
+        ],
+        "name_card": {
+          "name": "Doozie's Doghouse",
+          "lines": [
+            "LEGO 11227, with Gabby's house",
+            "LEGO's US date: January 1, 2027"
+          ]
+        },
+        "product": {
+          "name": "LEGO Gabby's Dollhouse and Doozie's Doghouse (11227)",
+          "maker": "LEGO",
+          "page": "https://www.lego.com/en-us/product/gabbys-dollhouse-and-doozies-doghouse-11227",
+          "url": "https://www.lego.com/cdn/cs/set/assets/blt4c6b0ecc37e254d7/blt43d085a30853df0b-11227_Prod.png",
+          "size": {
+            "dim": "w",
+            "in": 8.5
+          },
+          "base_frac": 0.66,
+          "labels": [
+            {
+              "text": "Doozie's doghouse",
+              "at": [
+                0.24,
+                0.1
+              ],
+              "cue": [
+                "size",
+                "pair"
+              ]
+            },
+            {
+              "text": "Gabby's dollhouse",
+              "at": [
+                0.8,
+                0.06
+              ],
+              "cue": [
+                "size",
+                "wide"
+              ]
+            }
+          ]
+        },
+        "measure": {
+          "dim": "w",
+          "text": "8½ in",
+          "cue": [
+            "size",
+            "wide"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Pieces, by LEGO",
+          "lines": [
+            {
+              "text": "Doozie and Gabby: 133",
+              "size": "big",
+              "cue": [
+                "fact",
+                "pieces"
+              ]
+            },
+            {
+              "text": "The big Gabby house: 498",
+              "size": "small",
+              "cue": [
+                "fact",
+                "quarter"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "pieces"
+          ]
+        },
+        "punch": {
+          "struck": "10788",
+          "written": "11227",
+          "strike_cue": [
+            "punch",
+            "small"
+          ],
+          "write_cue": [
+            "punch",
+            "number"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-W53-room-who-is-skye-pup-squad",
+      "format": "room",
+      "networks": [
+        "youtube"
+      ],
+      "title": "Skye's Pup Squad: PAW Patrol's Skye gets her own show, explained for parents",
+      "caption": "Skye is one of the PAW Patrol pups, and Spin Master makes her toys. Skye's Pup Squad, a PAW Patrol spin-off with Skye, Everest and Liberty, starts on Nickelodeon in March 2027, by Spin Master and Nickelodeon's announcement; the day is not announced. The Skye plush shown is 8 inches, by Spin Master.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/skyes-pup-squad-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+      "link": "https://everylittleroom.com/guides/skyes-pup-squad-toys?utm_source=youtube&utm_medium=short&utm_campaign=room",
+      "tags": [
+        "skye's pup squad",
+        "paw patrol skye",
+        "skye pup squad show",
+        "paw patrol spin off"
+      ],
+      "earliest": "2027-01-02T14:00:00Z",
+      "latest": "2027-02-17T05:00:00Z",
+      "script": "PAW Patrol is on the birthday list. / Skye. / One of the PAW Patrol pups. Spin Master makes her toys. / This plush: eight inches. Shorter than printer paper. / In March, she gets her own show: Skye's Pup Squad. / So that's the name to listen for this spring.",
+      "ai": {
+        "generated": false
+      },
+      "prompts": {
+        "room": 15,
+        "angle": "who",
+        "subject": "Skye",
+        "guide": "https://everylittleroom.com/guides/skyes-pup-squad-toys",
+        "titles": {
+          "youtube": {
+            "title": "Who is Skye, and what is Skye's Pup Squad?",
+            "chip": "For parents"
+          }
+        },
+        "lines": [
+          {
+            "id": "hook",
+            "text": "PAW Patrol is on the birthday list."
+          },
+          {
+            "id": "name",
+            "text": "Skye."
+          },
+          {
+            "id": "who",
+            "text": "One of the PAW Patrol pups. Spin Master makes her toys.",
+            "sources": [
+              "https://everylittleroom.com/guides/skyes-pup-squad-toys",
+              "https://shop.spinmaster.com/products/paw-patrol-skye-plush-8-in-6068588"
+            ]
+          },
+          {
+            "id": "size",
+            "text": "This plush: eight inches. Shorter than printer paper.",
+            "sources": [
+              "https://shop.spinmaster.com/products/paw-patrol-skye-plush-8-in-6068588"
+            ]
+          },
+          {
+            "id": "fact",
+            "text": "In March, she gets her own show: Skye's Pup Squad.",
+            "sources": [
+              "https://everylittleroom.com/guides/skyes-pup-squad-toys"
+            ]
+          },
+          {
+            "id": "punch",
+            "text": "So that's the name to listen for this spring."
+          }
+        ],
+        "name_card": {
+          "name": "Skye",
+          "lines": [
+            "A PAW Patrol pup",
+            "Her own show: March 2027"
+          ]
+        },
+        "product": {
+          "name": "PAW Patrol Skye plush, 8 in",
+          "maker": "Spin Master",
+          "page": "https://shop.spinmaster.com/products/paw-patrol-skye-plush-8-in-6068588",
+          "url": "https://shop.spinmaster.com/cdn/shop/files/tu83u42vkxqtnpacqmdk.jpg?v=1790106779",
+          "size": {
+            "dim": "h",
+            "in": 8
+          },
+          "labels": []
+        },
+        "measure": {
+          "dim": "h",
+          "text": "8 in",
+          "cue": [
+            "size",
+            "eight"
+          ],
+          "paper_cue": [
+            "size",
+            "printer"
+          ]
+        },
+        "fact": {
+          "kind": "note",
+          "title": "Skye's Pup Squad",
+          "lines": [
+            {
+              "text": "Nickelodeon, March 2027",
+              "size": "big",
+              "cue": [
+                "fact",
+                "March"
+              ]
+            },
+            {
+              "text": "The day isn't announced",
+              "size": "small",
+              "cue": [
+                "fact",
+                "show"
+              ]
+            }
+          ],
+          "pan_cue": [
+            "fact",
+            "show"
+          ]
+        },
+        "punch": {
+          "struck": "PAW Patrol",
+          "written": "Skye's Pup Squad",
+          "strike_cue": [
+            "punch",
+            "name"
+          ],
+          "write_cue": [
+            "punch",
+            "spring"
+          ]
+        }
+      }
+    }
+  ]
+}
