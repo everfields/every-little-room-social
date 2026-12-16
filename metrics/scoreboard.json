@@ -1,7 +1,7 @@
 {
   "networks": {
     "youtube": {
-      "posts_with_numbers": 23,
+      "posts_with_numbers": 24,
       "floor": 54.0,
       "formats": {
         "answer": {
@@ -12,14 +12,14 @@
           "state": "live"
         },
         "room": {
-          "posts": 3,
-          "median_views": 402,
-          "best_views": 1051,
-          "best_vs_floor": 19.46,
+          "posts": 4,
+          "median_views": 409.0,
+          "best_views": 1052,
+          "best_vs_floor": 19.48,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-16T08:43:43Z"
+  "at": "2026-12-16T19:31:33Z"
 }
