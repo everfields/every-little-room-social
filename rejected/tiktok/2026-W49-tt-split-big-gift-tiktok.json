@@ -40,5 +40,9 @@
       "7b494b436f0b1200",
       "6836274b76002700"
     ]
+  },
+  "rejected": {
+    "at": "2026-12-17T14:10:33.132Z",
+    "why": "stale: Kitty Fairy's Flutter-riffic Playset (n66) is about $36.99 at Walmart in data/products.json of 2026-12-16 (checked 2026-12-15); the post says about $51 on its hook, card, voice and caption (social run 2612171509, D-148 re-check)"
   }
 }
