@@ -7,19 +7,19 @@
         "answer": {
           "posts": 20,
           "median_views": 44.0,
-          "best_views": 159,
-          "best_vs_floor": 2.74,
+          "best_views": 160,
+          "best_vs_floor": 2.76,
           "state": "live"
         },
         "room": {
           "posts": 4,
-          "median_views": 482.5,
-          "best_views": 1055,
-          "best_vs_floor": 18.19,
+          "median_views": 487.5,
+          "best_views": 1056,
+          "best_vs_floor": 18.21,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-18T05:38:52Z"
+  "at": "2026-12-18T13:03:07Z"
 }
