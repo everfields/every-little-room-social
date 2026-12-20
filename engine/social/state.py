@@ -170,6 +170,10 @@ class GuardState:
         until = parse_iso(self.brake_until.get(network, ""))
         return bool(until and now < until)
 
+    def lift(self, network: str) -> None:
+        self.brake_until.pop(network, None)
+        self.brake_reason.pop(network, None)
+
     def trip(self, network: str, now: datetime, reason: str, hours: int) -> bool:
         """Halve the network's posts for `hours`. Returns False when the same reason already tripped it."""
         if self.brake_reason.get(network) == reason[:300] and self.braked(network, now):

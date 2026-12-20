@@ -356,6 +356,13 @@ class TestAdapters(unittest.TestCase):
         self.assertEqual(body["mode"], "shareNow")
         self.assertEqual(body["assets"][0]["video"]["url"], "https://x/m/a.mp4")
         self.assertTrue(res.url.startswith("https://tiktok.dry.run"))
+        self.assertNotIn("metadata", body)
+
+    def test_buffer_tiktok_labels_ai_made_video(self):
+        a = self.recording(BufferTikTok, {"BUFFER_CHANNEL_TIKTOK": "ch1"})
+        a.post(self.media(self.tmp), PostSpec(caption="hello", ai_generated=True))
+        body = a.transport.requests[0].json["variables"]["input"]
+        self.assertEqual(body["metadata"], {"tiktok": {"isAiGenerated": True}})
 
     def test_buffer_still_sending_is_handed_not_published(self):
         cls = BufferTikTok
@@ -568,8 +575,11 @@ class TestPublishRun(TmpCase):
         self.r.env["SOCIAL_LIVE_NETWORKS"] = "youtube"
         stub = Stub(lambda q: answers(q))
         res = self.go(stub)
-        self.assertEqual(res[0].action, "dry-run")
+        # in a live run a network that is not live is skipped, never rehearsed into the real log (its queue item, slot
+        # and day's count stay unused: Intelligence Pick's TikTok, 2026-11-23 to 11-25)
+        self.assertEqual(res[0].action, "skipped")
         self.assertEqual(stub.requests, [])
+        self.assertFalse(any(r["network"] == "tiktok" for r in self.r.log.rows()))
 
     def test_live_post_writes_pending_first(self):
         self.seed()
@@ -907,19 +917,69 @@ class TestWatch(TmpCase):
         self.assertIn("heartbeat", keys)
         self.assertEqual(rep["unrendered"], ["2026-W47"])
 
-    def test_a_network_with_no_slots_is_quiet_and_clears_its_runway_alarm(self):
-        raw = json.loads(json.dumps(BASE))
-        raw["networks"]["tiktok"]["slots"] = []
-        r = Repo(raw)
-        self.addCleanup(r.close)
-        st = GuardState(r.state / "state.json")
-        st.alarms["runway-tiktok"] = {"title": "x", "sent_at": iso(et(2026, 11, 10, 3)), "cleared": False}
-        a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c",
-                              transport=Stub(lambda q: HttpResponse(204)), now=et(2026, 11, 12, 12))
-        rep = watch.check(r.dir, r.state, r.cfg, a, et(2026, 11, 12, 12))
-        self.assertTrue(rep["runway"]["tiktok"]["quiet"])
-        self.assertNotIn("runway-tiktok", {x["key"] for x in a.sent if x["type"] != "social-clear"})
-        self.assertIn(("social-clear", "runway-tiktok"), [(x["type"], x["key"]) for x in a.sent])
+    def _alarms(self, now):
+        return alarms_mod.Alarms(GuardState(self.r.state / "state.json"), {"COS_EVENT_TOKEN": "t"}, live=True,
+                                 company_repo="o/c", transport=Stub(lambda q: HttpResponse(204)), now=now)
+
+    def _row(self, network, id_, at, status="published", url="https://x/y", remote="r1"):
+        self.r.log.append(PostRow(id=id_, network=network, status=status, at=iso(at), url=url, remote_id=remote))
+
+    def test_an_enabled_network_that_is_not_live_alarms(self):
+        # Intelligence Pick, 2026-11-25: BUFFER_API_KEY was stored empty, so TikTok never entered the live set and
+        # stayed in dry run for five days with no alarm.
+        self.r.env.update({"SOCIAL_LIVE_NETWORKS": "auto", "SOCIAL_READY_NETWORKS": "youtube"})
+        now = et(2026, 11, 25, 12)
+        a = self._alarms(now)
+        rep = watch.check(self.r.dir, self.r.state, self.r.cfg, a, now)
+        keys = {x["key"] for x in a.sent}
+        self.assertIn("not-ready-tiktok", keys)
+        self.assertNotIn("not-ready-youtube", keys)
+        self.assertIn("tiktok", rep["not_ready"])
+
+    def test_silent_network_alarms_and_a_dry_post_is_not_a_post(self):
+        now = et(2026, 11, 25, 12)
+        self._row("youtube", "y1", now - timedelta(days=8))
+        self._row("tiktok", "t1", now - timedelta(days=9), url="https://tiktok.dry.run/p/dry", remote="dry-post")
+        self._row("instagram", "i1", now - timedelta(days=1))
+        a = self._alarms(now)
+        rep = watch.check(self.r.dir, self.r.state, self.r.cfg, a, now)
+        keys = {x["key"] for x in a.sent}
+        self.assertIn("silent-youtube", keys)
+        self.assertIn("silent-tiktok", keys)  # its only row is a rehearsal: never posted, counted from that row
+        self.assertNotIn("silent-instagram", keys)
+        self.assertEqual(rep["last_post"]["tiktok"], "")
+
+    def test_an_outside_feed_gone_quiet_or_unreadable_alarms(self):
+        self.r.raw["outside"] = {"pinterest": {"feed": "https://example.test/feed.rss"}}
+        (self.r.dir / "social.json").write_text(json.dumps(self.r.raw), encoding="utf-8")
+        now = datetime(2026, 11, 25, 12, tzinfo=timezone.utc)
+
+        def rss(day):
+            return (f"<rss><channel><item><pubDate>{day} Nov 2026 11:05:41 GMT</pubDate></item>"
+                    f"<item><pubDate>14 Nov 2026 11:05:41 GMT</pubDate></item></channel></rss>").encode()
+
+        st = GuardState(self.r.state / "state.json")  # one state across runs: the failed-read count is kept in it
+
+        def keys(fetch):
+            a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c",
+                                  transport=Stub(lambda q: HttpResponse(204)), now=now)
+            watch.check(self.r.dir, self.r.state, self.r.cfg, a, now, fetch=fetch)
+            return {x["key"] for x in a.sent if x["type"] == "social-alarm"}
+
+        self.assertNotIn("silent-pinterest", keys(lambda u: rss("Wed, 25")))
+        self.assertIn("silent-pinterest", keys(lambda u: rss("Sun, 15")))
+
+        def down(u):
+            raise OSError("403")
+
+        # One failed read is not an alarm (Pinterest's RSS flapped for every account, 2026-12-16); the third in a row is,
+        # and a good read resets the count.
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(lambda u: rss("Wed, 25")))
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertNotIn("unread-pinterest", keys(down))
+        self.assertIn("unread-pinterest", keys(down))
 
     def test_dry_run_raises_no_runway_alarm(self):
         r = Repo(env={"SOCIAL_CRON": "dry-run"})
@@ -1153,6 +1213,31 @@ class TestMetrics(TmpCase):
         metrics.react(self.r.state, self.r.cfg, metrics.Collection(), a, now)
         self.assertEqual(len([x for x in a.sent[before:] if x["type"] == "metric-social-breakout"]), 0)
 
+
+    def test_young_posts_do_not_trip_the_reach_brake_and_a_young_trip_is_lifted(self):
+        # Intelligence Pick, 2026-12-15, #559: three posts 3-9 h old (106-226 views) against day-old posts (~650)
+        # tripped the brake and halved the posts for 72 h.
+        now = et(2026, 12, 15, 18)
+        col = metrics.Collection()
+        for i in range(22):
+            at = iso(now - timedelta(days=30 - i))
+            col.posts.append(metrics.PostNumbers("tiktok", f"r{i}", f"u{i}", f"i{i}", "f", at, views=650))
+        for i, h in enumerate((9, 6, 3)):
+            col.posts.append(metrics.PostNumbers("tiktok", f"y{i}", f"v{i}", f"k{i}", "f", iso(now - timedelta(hours=h)),
+                                                 views=150))
+        metrics.write(self.r.state, col, now)
+        st = GuardState.load(self.r.state / "state.json")
+        st.trip("tiktok", now - timedelta(hours=1), "reach fell from a median of 626.5 to 226", 72)
+        st.alarms["brake-tiktok"] = {"at": iso(now)}
+        a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c", transport=Stub(lambda q: HttpResponse(204)), now=now)
+        metrics.react(self.r.state, self.r.cfg, metrics.Collection(), a, now)
+        self.assertFalse(st.braked("tiktok", now))
+        self.assertTrue(any(x["type"] == "social-clear" and x["key"] == "brake-tiktok" for x in a.sent))
+        self.assertFalse(any(x.get("key") == "brake-tiktok" and x["type"] != "social-clear" for x in a.sent))
+        # A brake from a limit error is not lifted by the reach reading.
+        st.trip("tiktok", now, "limit error: 429", 72)
+        metrics.react(self.r.state, self.r.cfg, metrics.Collection(), a, now)
+        self.assertTrue(st.braked("tiktok", now))
 
 class TestPages(TmpCase):
     def test_runway_keeps_unposted_and_recent(self):

@@ -365,6 +365,13 @@ def read_csv(path: Path) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
+def _posted(p: dict) -> datetime | None:
+    raw = str(p.get("posted_at") or "")
+    if len(raw) == 10:
+        raw += "T00:00:00Z"
+    return parse_iso(raw)
+
+
 def latest_posts(rows: list[dict]) -> list[dict]:
     last: dict[tuple[str, str], dict] = {}
     for r in rows:
@@ -470,13 +477,23 @@ def react(state_dir: Path, cfg: Config, col: Collection, alarms: Alarms, now: da
     posts = latest_posts(read_csv(state_dir / "metrics" / "posts.csv"))
     for net, b in board["networks"].items():
         views = [_int(p["views"]) for p in posts if p["network"] == net and _int(p.get("views")) is not None]
-        if len(views) >= 25:
-            recent, before = statistics.median(views[-5:]), statistics.median(views[-25:-5])
-            if before >= cfg.reach_floor and recent <= cfg.reach_ratio * before:
-                if st.trip(net, now, f"reach fell from a median of {before} to {recent}", cfg.brake_hours):
-                    alarms.raise_(f"brake-{net}", f"{net}: reach halved; the brake tripped",
-                                  f"The last 5 posts' median is {recent}, against {before} before. Posts are halved for "
-                                  f"{cfg.brake_hours} h.")
+        # The brake reads only posts old enough to have had their views: a post hours old is not a fall in reach.
+        ripe = now - timedelta(hours=cfg.reach_mature_hours)
+        mature = [_int(p["views"]) for p in posts if p["network"] == net and _int(p.get("views")) is not None
+                  and (_posted(p) or now) <= ripe]
+        fell = False
+        if len(mature) >= 25:
+            recent, before = statistics.median(mature[-5:]), statistics.median(mature[-25:-5])
+            fell = before >= cfg.reach_floor and recent <= cfg.reach_ratio * before
+            if fell and st.trip(net, now, f"reach fell from a median of {before} to {recent}", cfg.brake_hours):
+                alarms.raise_(f"brake-{net}", f"{net}: reach halved; the brake tripped",
+                              f"The last 5 mature posts' median (posted {cfg.reach_mature_hours:g} h ago or more) is "
+                              f"{recent}, against {before} before. Posts are halved for {cfg.brake_hours} h.")
+        if not fell and st.brake_reason.get(net, "").startswith("reach fell"):
+            # A reach brake whose fall the mature posts no longer show (or one tripped by young posts) is lifted;
+            # a brake from a limit error (publish) is left to run its hours.
+            st.lift(net)
+            alarms.clear(f"brake-{net}", f"{net}: the mature posts show no fall in reach; the brake is lifted")
         floor = b["floor"]
         if not floor or len(views) < 5:
             continue
