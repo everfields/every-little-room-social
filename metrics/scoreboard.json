@@ -6,20 +6,20 @@
       "formats": {
         "answer": {
           "posts": 20,
-          "median_views": 45.0,
-          "best_views": 163,
-          "best_vs_floor": 2.76,
+          "median_views": 45.5,
+          "best_views": 164,
+          "best_vs_floor": 2.78,
           "state": "live"
         },
         "room": {
           "posts": 6,
-          "median_views": 405.0,
-          "best_views": 1060,
-          "best_vs_floor": 17.97,
+          "median_views": 423.0,
+          "best_views": 1061,
+          "best_vs_floor": 17.98,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-21T21:10:42Z"
+  "at": "2026-12-22T02:44:58Z"
 }
