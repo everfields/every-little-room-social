@@ -13,13 +13,13 @@
         },
         "room": {
           "posts": 7,
-          "median_views": 458,
-          "best_views": 1063,
-          "best_vs_floor": 14.17,
+          "median_views": 460,
+          "best_views": 1064,
+          "best_vs_floor": 14.19,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-23T19:10:04Z"
+  "at": "2026-12-24T01:35:11Z"
 }
