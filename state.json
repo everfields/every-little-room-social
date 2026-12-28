@@ -1,9 +1,8 @@
 {
   "alarms": {
     "heartbeat": {
-      "cleared": true,
-      "cleared_at": "2026-12-14T16:32:19Z",
-      "sent_at": "2026-12-14T14:06:39Z",
+      "cleared": false,
+      "sent_at": "2026-12-28T10:26:11Z",
       "title": "a batch is waiting to render"
     },
     "quarantine": {
