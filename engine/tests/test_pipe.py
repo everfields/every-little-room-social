@@ -889,7 +889,7 @@ class TestWatch(TmpCase):
         watch.check(self.r.dir, self.r.state, self.r.cfg, a, et(2026, 11, 12, 12))
         self.assertEqual([x["type"] for x in a.sent], ["social-clear"])
 
-    def _old_heartbeat(self, week: str):
+    def _old_heartbeat(self, week: str, waiting_h: float | None = None):
         for i in range(30):
             self.r.add(id_=f"t-{i:03d}")
             self.r.add(network="instagram", id_=f"i-{i:03d}")
@@ -902,6 +902,10 @@ class TestWatch(TmpCase):
         for w in ("2026-W46", "2026-W47"):
             (b / f"{w}.json").write_text("{}", encoding="utf-8")
         st = GuardState(self.r.state / "state.json")
+        if waiting_h is not None:  # an earlier check saw the batch and saved it
+            st.waiting_since["2026-W47"] = iso(et(2026, 11, 12, 12) - timedelta(hours=waiting_h))
+            st.save()
+            st = GuardState.load(st.path)
         a = alarms_mod.Alarms(st, {"COS_EVENT_TOKEN": "t"}, live=True, company_repo="o/c",
                               transport=Stub(lambda q: HttpResponse(204)), now=et(2026, 11, 12, 12))
         rep = watch.check(self.r.dir, self.r.state, self.r.cfg, a, et(2026, 11, 12, 12))
@@ -913,9 +917,18 @@ class TestWatch(TmpCase):
         self.assertEqual(rep["unrendered"], [])
 
     def test_an_old_heartbeat_with_a_batch_waiting_alarms(self):
-        rep, keys = self._old_heartbeat("2026-W46")
+        rep, keys = self._old_heartbeat("2026-W46", waiting_h=37)
         self.assertIn("heartbeat", keys)
         self.assertEqual(rep["unrendered"], ["2026-W47"])
+
+    def test_a_batch_that_just_landed_after_a_quiet_spell_does_not_alarm(self):
+        rep, keys = self._old_heartbeat("2026-W46")
+        self.assertNotIn("heartbeat", keys)
+        self.assertEqual(rep["unrendered"], ["2026-W47"])
+
+    def test_a_batch_inside_its_render_time_does_not_alarm(self):
+        _, keys = self._old_heartbeat("2026-W46", waiting_h=35)
+        self.assertNotIn("heartbeat", keys)
 
     def _alarms(self, now):
         return alarms_mod.Alarms(GuardState(self.r.state / "state.json"), {"COS_EVENT_TOKEN": "t"}, live=True,

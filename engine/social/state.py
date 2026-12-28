@@ -140,6 +140,7 @@ class GuardState:
     failures: dict[str, int] = field(default_factory=dict)  # consecutive non-retryable failures
     alarms: dict[str, dict] = field(default_factory=dict)  # key -> {title, sent_at, cleared}
     seen: dict[str, dict] = field(default_factory=dict)  # remote id -> {network, first_seen}; for removal checks
+    waiting_since: dict[str, str] = field(default_factory=dict)  # unrendered batch -> when a check first saw it
 
     @classmethod
     def load(cls, path: Path) -> "GuardState":

@@ -147,13 +147,20 @@ def check(root: Path, state_dir: Path, cfg: Config, alarms: Alarms, now: datetim
     done_week = str(hb.get("week", ""))
     waiting = sorted(b.stem for b in batch_dir.glob("*.json") if b.stem > done_week) if batch_dir.is_dir() else []
     report["unrendered"] = waiting
+    # The wait is the batch's own, from the first check that saw it: counted from the last render, a batch written after
+    # two quiet weeks alarmed two minutes after it landed (Every Little Room #758, 2026-12-28).
+    since = {w: alarms.state.waiting_since.get(w) or iso(now) for w in waiting}
+    alarms.state.waiting_since = since
+    oldest = min((d for d in map(parse_iso, since.values()) if d), default=now)
+    wait_h = (now - oldest).total_seconds() / 3600
     if live:
         age_h = (now - at).total_seconds() / 3600 if at else None
-        if age_h is None or (waiting and age_h > cfg.heartbeat_alarm_hours):
+        if age_h is None or (waiting and min(age_h, wait_h) > cfg.heartbeat_alarm_hours):
             alarms.raise_("heartbeat", "a batch is waiting to render",
                           f"The last render was {hb.get('at') or 'never'} "
                           f"({'never' if age_h is None else f'{age_h:.0f} h ago'}, week {done_week or 'none'}) and "
-                          f"{', '.join(waiting) or 'no batch'} is not rendered yet. Check the latest social-render run. "
+                          f"{', '.join(waiting) or 'no batch'} is not rendered yet, {wait_h:.0f} h after it was first "
+                          f"seen. Check the latest social-render run. "
                           f"Publishing carries on from the queue.")
         else:
             alarms.clear("heartbeat", f"heartbeat {hb.get('at')}, nothing waiting to render")
