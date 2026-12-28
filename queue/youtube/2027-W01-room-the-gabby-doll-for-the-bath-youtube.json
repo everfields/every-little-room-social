@@ -1,0 +1,27 @@
+{
+  "id": "2027-W01-room-the-gabby-doll-for-the-bath-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2027-W01",
+  "media": {
+    "file": "2027-W01-room-the-gabby-doll-for-the-bath.mp4",
+    "sha256": "2f3776f5aac471c916cf622d34d4fa1b869fd63786f39adf0fdaf980b15f0860",
+    "kind": "video"
+  },
+  "caption": "The Sing & Shine Mermaid Gabby doll, from Gabby's Dollhouse: The Movie, is waterproof and over 14 inches tall, by Spin Master, and its tail changes color in warm water. It lights up, plays music and takes AAA batteries. Check the listing for whether they come in the box.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Sing & Shine Mermaid Gabby doll: can it go in the bath, and how big is it?",
+  "language": "en",
+  "tags": [
+    "mermaid gabby doll",
+    "sing and shine mermaid gabby",
+    "gabby's dollhouse bath toy",
+    "gabby doll waterproof"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2027-01-09T14:00:00Z",
+  "latest": "2027-02-24T05:00:00Z"
+}
