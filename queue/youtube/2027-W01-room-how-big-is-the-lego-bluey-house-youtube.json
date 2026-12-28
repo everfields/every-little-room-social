@@ -1,0 +1,27 @@
+{
+  "id": "2027-W01-room-how-big-is-the-lego-bluey-house-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2027-W01",
+  "media": {
+    "file": "2027-W01-room-how-big-is-the-lego-bluey-house.mp4",
+    "sha256": "83be88c716812e1711b38ffa14c274ddeb6f9e4519c63537f33e94a903eeed82",
+    "kind": "video"
+  },
+  "caption": "LEGO Bluey's Family House, set 11203, is over 8 inches high and 8 inches wide, by LEGO, with 382 pieces and Bluey, Bingo, Mum and Dad, for ages 4 and up. The big plastic Heeler House is another toy, and stores don't agree on its height: about 21 inches in one place, about 29 in another. Check the height on the page of the store you buy from.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/bluey-heeler-house?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "LEGO Bluey's Family House 11203: how big is it next to the plastic Heeler House?",
+  "language": "en",
+  "tags": [
+    "lego bluey house",
+    "lego 11203",
+    "bluey heeler house size",
+    "bluey family house lego"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2027-01-06T14:00:00Z",
+  "latest": "2027-02-21T05:00:00Z"
+}
