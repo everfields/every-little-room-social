@@ -184,5 +184,6 @@
       "network": "youtube"
     }
   },
-  "stopped": {}
+  "stopped": {},
+  "waiting_since": {}
 }
