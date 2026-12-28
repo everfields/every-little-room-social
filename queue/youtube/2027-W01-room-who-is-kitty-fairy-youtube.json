@@ -1,0 +1,27 @@
+{
+  "id": "2027-W01-room-who-is-kitty-fairy-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2027-W01",
+  "media": {
+    "file": "2027-W01-room-who-is-kitty-fairy.mp4",
+    "sha256": "6133470b103fbfb8b39f07982710fdbeb5bfaf154cc7bc0d7273a061608a0120",
+    "kind": "video"
+  },
+  "caption": "Kitty Fairy is the tiny cat with wings who lives in the Fairy Tail Garden in Gabby's Dollhouse, very gentle and nurturing, by the show's own site. As a plush we found three sizes: 6 inches, 8 inches, and a 14-inch Rainbow Light-Up one that takes 2 AAA batteries. Check the size on the listing before you buy.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/gabbys-dollhouse-plush-and-dolls?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: Spin Master. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "Who is Kitty Fairy? The pink cat with wings from Gabby's Dollhouse, for parents",
+  "language": "en",
+  "tags": [
+    "kitty fairy",
+    "gabby's dollhouse kitty fairy",
+    "kitty fairy plush",
+    "who is kitty fairy"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2027-01-05T14:00:00Z",
+  "latest": "2027-02-20T05:00:00Z"
+}
