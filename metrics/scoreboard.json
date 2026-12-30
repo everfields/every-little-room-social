@@ -2,24 +2,24 @@
   "networks": {
     "youtube": {
       "posts_with_numbers": 33,
-      "floor": 166.0,
+      "floor": 166.5,
       "formats": {
         "answer": {
           "posts": 20,
           "median_views": 48.0,
           "best_views": 172,
-          "best_vs_floor": 1.04,
+          "best_vs_floor": 1.03,
           "state": "kill"
         },
         "room": {
           "posts": 13,
           "median_views": 370,
-          "best_views": 1074,
+          "best_views": 1078,
           "best_vs_floor": 6.47,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-30T17:10:05Z"
+  "at": "2026-12-30T23:48:52Z"
 }
