@@ -1,25 +1,25 @@
 {
   "networks": {
     "youtube": {
-      "posts_with_numbers": 32,
-      "floor": 165.5,
+      "posts_with_numbers": 33,
+      "floor": 166.0,
       "formats": {
         "answer": {
           "posts": 20,
           "median_views": 48.0,
-          "best_views": 171,
-          "best_vs_floor": 1.03,
+          "best_views": 172,
+          "best_vs_floor": 1.04,
           "state": "kill"
         },
         "room": {
-          "posts": 12,
-          "median_views": 425.0,
+          "posts": 13,
+          "median_views": 370,
           "best_views": 1074,
-          "best_vs_floor": 6.49,
+          "best_vs_floor": 6.47,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-30T06:53:25Z"
+  "at": "2026-12-30T17:10:05Z"
 }
