@@ -12,7 +12,7 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 540px; height: 960px; overflow: hidden; background: var(--bg); color: var(--text);
-  font-family: "Inter", system-ui, sans-serif; font-feature-settings: "tnum" 1, "ss01" 1; -webkit-font-smoothing: antialiased; }
+  font-family: "Inter", system-ui, sans-serif; font-feature-settings: "ss01" 1; -webkit-font-smoothing: antialiased; }
 body::before { content: ""; position: absolute; inset: 0; opacity: .07; pointer-events: none;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>"); }
 .motif { position: absolute; left: 0; right: 0; top: 0; height: 12px; display: none; }
@@ -56,6 +56,7 @@ h2 { font-size: 40px; line-height: 1.1; font-weight: 800; letter-spacing: -.015e
 .cmp .l { font-size: 25px; font-weight: 750; line-height: 1.18; margin-top: 3px; }
 .cmp .s { font-size: 22px; font-weight: 750; margin-top: 7px; }
 .insight { margin-top: auto; padding: 18px 20px; border-left: 5px solid var(--yellow); background: color-mix(in srgb, var(--yellow) 12%, transparent); font-size: 28px; font-weight: 800; line-height: 1.2; }
+.pr, .num, .cmp .p { font-feature-settings: "tnum" 1, "ss01" 1; }
 .plan { display: block; margin: 0 auto; }
 .plan .room { fill: var(--room); stroke: var(--text); stroke-width: 3; }
 .plan .fixed { fill: var(--panel2); stroke: var(--line); stroke-width: 1.5; }
