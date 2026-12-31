@@ -2,7 +2,7 @@
   "networks": {
     "youtube": {
       "posts_with_numbers": 33,
-      "floor": 170.0,
+      "floor": 171.0,
       "formats": {
         "answer": {
           "posts": 20,
@@ -15,11 +15,11 @@
           "posts": 13,
           "median_views": 370,
           "best_views": 1078,
-          "best_vs_floor": 6.34,
+          "best_vs_floor": 6.3,
           "state": "double"
         }
       }
     }
   },
-  "at": "2026-12-31T17:22:52Z"
+  "at": "2026-12-31T23:45:04Z"
 }
