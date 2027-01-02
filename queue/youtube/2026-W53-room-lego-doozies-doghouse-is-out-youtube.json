@@ -1,0 +1,27 @@
+{
+  "id": "2026-W53-room-lego-doozies-doghouse-is-out-youtube",
+  "network": "youtube",
+  "format": "room",
+  "batch": "2026-W53",
+  "media": {
+    "file": "2026-W53-room-lego-doozies-doghouse-is-out.mp4",
+    "sha256": "9d84d47c0cb97da9d79fefaade7571674e3cdf16a486dcf3a075e28d89ea9031",
+    "kind": "video"
+  },
+  "caption": "LEGO Gabby's Dollhouse and Doozie's Doghouse, set 11227, had LEGO's US date of January 1, 2027: two small brick-built houses side by side, Doozie's doghouse and Gabby's house, about as wide as a sheet of printer paper. It has 133 pieces for ages 4 and up, about a quarter of the 498-piece LEGO Gabby's Dollhouse 10788.\n\nWhere to buy, sizes and dates, every source dated: https://everylittleroom.com/guides/doozies-doghouse-toys?utm_source=youtube&utm_medium=short&utm_campaign=room\neverylittleroom.com\n\nPhoto: LEGO. The house is our own drawing. Synthetic voice. Independent site for grown-ups, not affiliated with the show, its studio or the toy makers. As an Amazon Associate we earn from qualifying purchases.",
+  "title": "LEGO Doozie's Doghouse 11227 is out: how big it is, for parents",
+  "language": "en",
+  "tags": [
+    "lego doozie's doghouse",
+    "lego 11227",
+    "doozie's doghouse toys",
+    "lego gabby's dollhouse"
+  ],
+  "ai": {
+    "generated": false,
+    "realistic": false
+  },
+  "trial": false,
+  "earliest": "2027-01-01T14:00:00Z",
+  "latest": "2027-02-16T05:00:00Z"
+}
